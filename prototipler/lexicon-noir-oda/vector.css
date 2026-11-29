@@ -1,0 +1,1 @@
+#roomSvg{display:block;overflow:visible}#roomSvg [data-id]{cursor:pointer;outline:none}#roomSvg [data-id]:focus-visible{filter:drop-shadow(0 0 4px #fff4db)}.help #roomSvg [data-id]{filter:drop-shadow(0 0 3px #fff4db)}#world{isolation:isolate}#viewport{background:#246b75}.case small{font-size:8px}#game.phone{width:min(100%,420px)}

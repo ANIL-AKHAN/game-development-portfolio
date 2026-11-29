@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>KOPUK (LexiLoop) - Tam Sürüm Demo</title>
+  <link rel="stylesheet" href="../../shared/mobile_frame.css">
+  <link rel="stylesheet" href="kopuk.css">
+</head>
+<body>
+
+  <!-- 1. Top Header -->
+  <header class="game-header">
+    <div class="header-left">
+      <div class="streak-pill">
+        <span>🔥</span>
+        <span id="streak-count">3 Gün</span>
+      </div>
+    </div>
+
+    <div class="header-center">
+      <div class="logo-title">
+        <span>🔗</span> KOPUK
+      </div>
+      <div class="logo-sub" id="puzzle-title">GÜNLÜK BULMACA #42</div>
+    </div>
+
+    <div class="header-right">
+      <button class="icon-btn hint-btn" onclick="window.kopukEngine.triggerHint()" title="İpucu Al">💡</button>
+      <button class="icon-btn" onclick="toggleSound(this)" title="Sesi Aç/Kapat">🔊</button>
+      <button class="icon-btn" onclick="showHelp()" title="Nasıl Oynanır?">ℹ️</button>
+    </div>
+  </header>
+
+  <!-- 2. Mode Switcher (Günlük / Sınırsız / 60s Hızlı) -->
+  <nav class="mode-bar">
+    <button class="mode-tab active" data-mode="daily">📅 Günlük</button>
+    <button class="mode-tab" data-mode="endless">♾️ Sınırsız</button>
+    <button class="mode-tab" data-mode="blitz">⚡ 60s Hızlı</button>
+  </nav>
+
+  <!-- Blitz Mode Timer Bar -->
+  <div class="blitz-bar" id="blitz-bar">
+    <span id="blitz-time-text">60s</span>
+    <div class="blitz-timer-container">
+      <div class="blitz-timer-fill" id="blitz-timer-fill"></div>
+    </div>
+    <span id="blitz-score-text">Puan: 0</span>
+  </div>
+
+  <!-- 3. Minimalist Status Pill -->
+  <div class="status-bar-container">
+    <div class="status-pill" id="status-text">
+      Kural: <b>Son 2 harf = ilk 2 harf</b>.
+    </div>
+  </div>
+
+  <!-- 4. Central Interactive Arena -->
+  <main class="arena-wrapper" id="arena-wrapper">
+    <!-- FX Canvas for Particles & Shockwaves -->
+    <canvas id="fx-canvas"></canvas>
+
+    <!-- SVG Elastic Connector Cords -->
+    <svg class="elastic-svg" id="elastic-svg">
+      <defs>
+        <linearGradient id="goldLockGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#fbbf24"/>
+          <stop offset="60%" stop-color="#f59e0b"/>
+          <stop offset="100%" stop-color="#10b981"/>
+        </linearGradient>
+      </defs>
+      <g id="elastic-cords"></g>
+    </svg>
+
+    <!-- Center Emblem / Theme Reveal -->
+    <div class="center-emblem" id="center-emblem">
+      <div class="emblem-icon" id="emblem-icon">🎨</div>
+      <div class="emblem-label">GİZLİ TEMA</div>
+      <div class="emblem-theme" id="emblem-theme">MODERN TASARIM</div>
+    </div>
+
+    <!-- Active Word Nodes -->
+    <div id="nodes-container"></div>
+
+    <!-- FLOATING WORD POPOVER (Kelimelerin Yanında/Üstünde Açılan Açıklama Kartı) -->
+    <div class="word-popover" id="word-popover">
+      <div class="popover-header">
+        <div>
+          <span class="popover-word" id="popover-word">EKRAN</span>
+          <span class="popover-type" id="popover-type">İsim</span>
+        </div>
+        <button class="popover-close" onclick="window.kopukEngine.closePopover()">✕</button>
+      </div>
+      <p class="popover-meaning" id="popover-meaning">Üzerinde ışık veya görüntü beliren düzlem.</p>
+      <p class="popover-example" id="popover-example">Örnek: "Telefon ekranına saatlerce baktı."</p>
+    </div>
+  </main>
+
+  <!-- 5. Bottom Syllable Dock (100% Görünür & Tıklanabilir) -->
+  <footer class="bottom-dock">
+    <div class="dock-header">EKSİK HECEYE TIKLA VEYA SÜRÜKLE</div>
+    <div class="syllable-container" id="syllable-container">
+      <!-- Syllable cards injected here -->
+    </div>
+  </footer>
+
+  <!-- 6. Completion & Share Modal -->
+  <div class="modal-overlay" id="completion-modal">
+    <div class="modal-card">
+      <div class="modal-badge">✨ ⛓️ ✨</div>
+      <h2 class="modal-title">ZİNCİR KİLİTLENDİ!</h2>
+      <div class="modal-theme-banner" id="modal-theme-banner">TEMA: MODERN TASARIM</div>
+      
+      <div class="share-grid-box" id="modal-share-grid">
+        KOPUK #42<br>
+        🟢 🟢 ⛓️ 🟢 🎯<br>
+        Kilit: 1 Hamle | Süre: 0:38
+      </div>
+
+      <button class="btn-primary" onclick="copyShareText()">📋 Sonucu Kopyala (Paylaş)</button>
+      <button class="btn-secondary" onclick="window.kopukEngine.nextLevel()">Sonraki Bulmaca ➔</button>
+    </div>
+  </div>
+
+  <!-- Shared Scripts -->
+  <script src="../../shared/audio_synth.js"></script>
+  <script src="../../shared/haptics.js"></script>
+  <script src="audio.js"></script>
+  <script src="kopuk.js"></script>
+
+  <script>
+    function showHelp() {
+      alert("KOPUK (LexiLoop) Nasıl Oynanır?\n\n1. Her kelimenin son 2 harfi, sonrakinin ilk 2 harfidir.\n2. Halkada bu kuralı bozan YABANCI KELİMEYİ tespit et ve parmağınla dışarı fırlat!\n3. Alttaki heceye TEK TIKLA dokunarak veya sürükleyerek boşluğu doldur.\n4. Kelimelere tıklayarak hemen yanlarında TDK sözlük açıklamalarını görebilirsin!\n5. 'Sınırsız' veya '60s Hızlı' modlarıyla yarışabilirsin.");
+    }
+
+    function copyShareText() {
+      const text = `KOPUK #42 🎯\n🟢 🟢 ⛓️ 🟢 🎯\nKilit: 1 Hamle | Süre: 0:38\nMinimalist Kelime Zinciri`;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(text);
+        alert("Sonuç panoya kopyalandı!\n\n" + text);
+      } else {
+        alert(text);
+      }
+    }
+  </script>
+</body>
+</html>

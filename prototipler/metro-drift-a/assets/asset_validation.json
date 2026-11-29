@@ -1,0 +1,14 @@
+{
+  "revision": "v0.5 clothes and foot IK",
+  "glb_version": 2,
+  "glb_bytes": 1648032,
+  "skins": 1,
+  "bones": 13,
+  "meshes": 15,
+  "primitives": 27,
+  "embedded_images": 5,
+  "triangles": 34116,
+  "blend_header_ok": true,
+  "fbx_header_ok": true,
+  "note": "Dosya doğrulaması; cihaz performansı veya Unity import kabulü değil."
+}
