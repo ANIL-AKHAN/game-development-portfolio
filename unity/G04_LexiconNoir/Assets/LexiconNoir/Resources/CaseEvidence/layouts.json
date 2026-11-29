@@ -1,0 +1,3534 @@
+{
+  "cases": [
+    {
+      "id": "LN-01-A",
+      "items": [
+        {
+          "id": "LN-01-A-E1",
+          "title": "Mühür kutusu",
+          "page": 0,
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "Kutuda teslim tezgâhının mavi boyası var."
+        },
+        {
+          "id": "LN-01-A-E2",
+          "title": "Teslim defteri",
+          "page": 0,
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-01-A-E3",
+          "title": "Koridor kayıt kartı",
+          "page": 0,
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-02-A",
+      "items": [
+        {
+          "id": "LN-02-A-E1",
+          "title": "Yeşil lifli dosya teli",
+          "page": 0,
+          "x": 512,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "Dosya telinde ek tasnif masasından gelen ince yeşil lif var."
+        },
+        {
+          "id": "LN-02-A-E2",
+          "title": "Zımba delikli sayfalar",
+          "page": 0,
+          "x": 640,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-02-A-E3",
+          "title": "Fotokopi işlem dökümü",
+          "page": 0,
+          "x": 768,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-02-A-E4",
+          "title": "Yırtık dilekçe başlığı",
+          "page": 0,
+          "x": 896,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-03-A",
+      "items": [
+        {
+          "id": "LN-03-A-E1",
+          "title": "Turuncu etiketli kart zarfı",
+          "page": 0,
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Kart zarfında kumanda atölyesinin turuncu etiketi bulunuyor."
+        },
+        {
+          "id": "LN-03-A-E2",
+          "title": "Bakım çizelgesi",
+          "page": 0,
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-03-A-E3",
+          "title": "Prova görüntüsü",
+          "page": 0,
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-03-A-E4",
+          "title": "Arızalı etiketi",
+          "page": 0,
+          "x": 384,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-04-A",
+      "items": [
+        {
+          "id": "LN-04-A-E1",
+          "title": "Kordonlu saat ağırlığı",
+          "page": 0,
+          "x": 512,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Ağırlığın kordonunda onarım bölümünün koyu ipliği var."
+        },
+        {
+          "id": "LN-04-A-E2",
+          "title": "Tezgâh tozu örneği",
+          "page": 0,
+          "x": 640,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-04-A-E3",
+          "title": "Sokak teslim kaydı",
+          "page": 0,
+          "x": 768,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-05-A",
+      "items": [
+        {
+          "id": "LN-05-A-E1",
+          "title": "Porselen gemi",
+          "page": 0,
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": "Kopyanın altında iade tezgâhına ait yapışkan lif kalmış."
+        },
+        {
+          "id": "LN-05-A-E2",
+          "title": "Katalog fotoğrafı",
+          "page": 0,
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-05-A-E3",
+          "title": "Paket tartım fişi",
+          "page": 0,
+          "x": 256,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-06-A",
+      "items": [
+        {
+          "id": "LN-06-A-E1",
+          "title": "Çift düğümlü valiz sapı",
+          "page": 0,
+          "x": 512,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": "Valiz sapındaki sicimde bagaj arabasının yeşil boya parçacıkları var."
+        },
+        {
+          "id": "LN-06-A-E2",
+          "title": "Üst üste bagaj etiketleri",
+          "page": 0,
+          "x": 640,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-06-A-E3",
+          "title": "Son tren kontrol fişi",
+          "page": 0,
+          "x": 768,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-07-A",
+      "items": [
+        {
+          "id": "LN-07-A-E1",
+          "title": "Tuz lekeli bilet zarfı",
+          "page": 0,
+          "x": 0,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": "Zarfın kıvrımında yalnız dış gişe rafında kullanılan mavi tebeşir tozu var."
+        },
+        {
+          "id": "LN-07-A-E2",
+          "title": "Çift delgili bilet",
+          "page": 0,
+          "x": 128,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-07-A-E3",
+          "title": "Turnike geçiş defteri",
+          "page": 0,
+          "x": 256,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-08-A",
+      "items": [
+        {
+          "id": "LN-08-A-E1",
+          "title": "Yağlı röle soketi",
+          "page": 0,
+          "x": 512,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": "Sokette yalnız depo içi servis tezgâhında kullanılan kırmızı gres bulunuyor."
+        },
+        {
+          "id": "LN-08-A-E2",
+          "title": "Seri numarası etiketi",
+          "page": 0,
+          "x": 640,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-08-A-E3",
+          "title": "Deneme turu çizelgesi",
+          "page": 0,
+          "x": 768,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-09-A",
+      "items": [
+        {
+          "id": "LN-09-A-E1",
+          "title": "Mühür kırıntılı tüp kılıfı",
+          "page": 0,
+          "x": 0,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": "Kılıfta bandın servis bölümüne özgü siyah kauçuk tozu var."
+        },
+        {
+          "id": "LN-09-A-E2",
+          "title": "İki tartım etiketi",
+          "page": 0,
+          "x": 128,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-09-A-E3",
+          "title": "Bant duruş şeridi",
+          "page": 0,
+          "x": 256,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-10-A",
+      "items": [
+        {
+          "id": "LN-10-A-E1",
+          "title": "Çantadan kopan kulp",
+          "page": 0,
+          "x": 512,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": "Kulpta durak penceresinin iç pervazındaki sarı cilanın izi var."
+        },
+        {
+          "id": "LN-10-A-E2",
+          "title": "Sahte sefer fişi",
+          "page": 0,
+          "x": 640,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-10-A-E3",
+          "title": "Araç çıkış defteri",
+          "page": 0,
+          "x": 768,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-11-A",
+      "items": [
+        {
+          "id": "LN-11-A-E1",
+          "title": "Mavi yağ izli mekanizma",
+          "page": 0,
+          "x": 0,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": "Mekanizmanın çeperinde yalnız ince ayar tezgâhındaki mavi yağ var."
+        },
+        {
+          "id": "LN-11-A-E2",
+          "title": "Kazınmış seri plakası",
+          "page": 0,
+          "x": 128,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-11-A-E3",
+          "title": "Kurma kontrol defteri",
+          "page": 0,
+          "x": 256,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-12-A",
+      "items": [
+        {
+          "id": "LN-12-A-E1",
+          "title": "Tebeşirli kumaş şeridi",
+          "page": 0,
+          "x": 512,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": "Şeritte yalnız kesim rulosunun iç yüzünde kullanılan mor işaret tebeşiri var."
+        },
+        {
+          "id": "LN-12-A-E2",
+          "title": "Düzeltmeli kol kalıbı",
+          "page": 0,
+          "x": 640,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-12-A-E3",
+          "title": "Prova teslim panosu",
+          "page": 0,
+          "x": 768,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-13-A",
+      "items": [
+        {
+          "id": "LN-13-A-E1",
+          "title": "Turuncu mürekkepli rulo",
+          "page": 0,
+          "x": 0,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": "Ruloda yalnız küçük yedek baskı tezgâhının turuncu mürekkebi var."
+        },
+        {
+          "id": "LN-13-A-E2",
+          "title": "Üstü çizilmiş baskı provası",
+          "page": 0,
+          "x": 128,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-13-A-E3",
+          "title": "Gece baskı sayacı",
+          "page": 0,
+          "x": 256,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-14-A",
+      "items": [
+        {
+          "id": "LN-14-A-E1",
+          "title": "Çift damgalı seramik parçası",
+          "page": 0,
+          "x": 512,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": "Kırık tabanda yalnız küçük sır tezgâhındaki bakır yeşili toz var."
+        },
+        {
+          "id": "LN-14-A-E2",
+          "title": "Sır numune levhası",
+          "page": 0,
+          "x": 640,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-14-A-E3",
+          "title": "Fırın soğuma kaydı",
+          "page": 0,
+          "x": 768,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-15-A",
+      "items": [
+        {
+          "id": "LN-15-A-E1",
+          "title": "Birleştirilmiş negatif şeridi",
+          "page": 0,
+          "x": 0,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": "Şeridin ek yerinde yalnız durulama masasındaki kırmızı bant lifi var."
+        },
+        {
+          "id": "LN-15-A-E2",
+          "title": "Uyumsuz kontak baskı",
+          "page": 0,
+          "x": 128,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-15-A-E3",
+          "title": "Banyo süre kartı",
+          "page": 0,
+          "x": 256,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-16-A",
+      "items": [
+        {
+          "id": "LN-16-A-E1",
+          "title": "Yeşil keçeli pusula",
+          "page": 0,
+          "x": 512,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": "Pusulanın altında yalnız taşıma sandığındaki yeşil keçenin lifleri var."
+        },
+        {
+          "id": "LN-16-A-E2",
+          "title": "Eski envanter fotoğrafı",
+          "page": 0,
+          "x": 640,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-16-A-E3",
+          "title": "Vitrin sayım defteri",
+          "page": 0,
+          "x": 768,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-17-A",
+      "items": [
+        {
+          "id": "LN-17-A-E1",
+          "title": "Çift çizgili krema kavanozu",
+          "page": 1,
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "Kavanoz kapağında yalnız deneme tezgâhında kullanılan sarı şeker tozu var."
+        },
+        {
+          "id": "LN-17-A-E2",
+          "title": "Kazınmış sipariş etiketi",
+          "page": 1,
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-17-A-E3",
+          "title": "Soğutucu teslim şeridi",
+          "page": 1,
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-18-A",
+      "items": [
+        {
+          "id": "LN-18-A-E1",
+          "title": "Nemli buket zarfı",
+          "page": 1,
+          "x": 512,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "Zarfta yalnız paket masasındaki yeşil çiçek süngerinin tanecikleri var."
+        },
+        {
+          "id": "LN-18-A-E2",
+          "title": "Yeniden bağlanmış kurdele",
+          "page": 1,
+          "x": 640,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-18-A-E3",
+          "title": "Kurye teslim fişi",
+          "page": 1,
+          "x": 768,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-19-A",
+      "items": [
+        {
+          "id": "LN-19-A-E1",
+          "title": "Yapışkan kenarlı harita",
+          "page": 1,
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Haritanın kenarında yalnız cilt masasındaki kehribar yapıştırıcının izi var."
+        },
+        {
+          "id": "LN-19-A-E2",
+          "title": "İlk baskı filigranı",
+          "page": 1,
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-19-A-E3",
+          "title": "Okuma salonu kaydı",
+          "page": 1,
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-20-A",
+      "items": [
+        {
+          "id": "LN-20-A-E1",
+          "title": "Mavi balmumlu kasa tabanı",
+          "page": 1,
+          "x": 512,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Tabandaki çivide yalnız soğuk depo rampasında kullanılan mavi balmumu var."
+        },
+        {
+          "id": "LN-20-A-E2",
+          "title": "İki farklı tartım fişi",
+          "page": 1,
+          "x": 640,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-20-A-E3",
+          "title": "Soğuk zincir şeridi",
+          "page": 1,
+          "x": 768,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-21-A",
+      "items": [
+        {
+          "id": "LN-21-A-E1",
+          "title": "İmza boyası numunesi",
+          "page": 1,
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": "Numunede yalnız rötuş masasındaki mor pigmentin tanecikleri var."
+        },
+        {
+          "id": "LN-21-A-E2",
+          "title": "Ön işlem fotoğrafı",
+          "page": 1,
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-21-A-E3",
+          "title": "Kurutma lambası günlüğü",
+          "page": 1,
+          "x": 256,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-22-A",
+      "items": [
+        {
+          "id": "LN-22-A-E1",
+          "title": "Ek yerli yayın bandı",
+          "page": 1,
+          "x": 512,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": "Ek yerinde yalnız kurgu konsolundaki mor işaretleme bandının lifi var."
+        },
+        {
+          "id": "LN-22-A-E2",
+          "title": "Kesilmiş lider şerit",
+          "page": 1,
+          "x": 640,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-22-A-E3",
+          "title": "Yayın çıkış grafiği",
+          "page": 1,
+          "x": 768,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-23-A",
+      "items": [
+        {
+          "id": "LN-23-A-E1",
+          "title": "Kırmızı işaretli nota sayfası",
+          "page": 1,
+          "x": 0,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": "Klipste yalnız arşiv masasındaki kırmızı düzeltme kaleminin tozu var."
+        },
+        {
+          "id": "LN-23-A-E2",
+          "title": "Sayfa köşesi fotoğrafı",
+          "page": 1,
+          "x": 128,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-23-A-E3",
+          "title": "Prova kayıt şeridi",
+          "page": 1,
+          "x": 256,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-24-A",
+      "items": [
+        {
+          "id": "LN-24-A-E1",
+          "title": "Kenarında lif kalan pafta",
+          "page": 1,
+          "x": 512,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": "Paftada yalnız geniş harita çekmecesindeki keten ayıracın lifleri var."
+        },
+        {
+          "id": "LN-24-A-E2",
+          "title": "Çakıştırma şeffafı",
+          "page": 1,
+          "x": 640,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-24-A-E3",
+          "title": "Zimmet dönüş kartı",
+          "page": 1,
+          "x": 768,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-25-A",
+      "items": [
+        {
+          "id": "LN-25-A-E1",
+          "title": "Mor kaplama pulcuğu",
+          "page": 1,
+          "x": 0,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": "Pulcukta yalnız optik ayar masasındaki mor parlatma pastasının izi var."
+        },
+        {
+          "id": "LN-25-A-E2",
+          "title": "Yıldız netlik grafiği",
+          "page": 1,
+          "x": 128,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-25-A-E3",
+          "title": "Kubbe açılış kaydı",
+          "page": 1,
+          "x": 256,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-26-A",
+      "items": [
+        {
+          "id": "LN-26-A-E1",
+          "title": "Mum lekeli sigorta parçası",
+          "page": 1,
+          "x": 512,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": "Parçada yalnız bakım rafındaki turuncu yalıtım mumunun izi var."
+        },
+        {
+          "id": "LN-26-A-E2",
+          "title": "Yalıtkan şerit",
+          "page": 1,
+          "x": 640,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-26-A-E3",
+          "title": "Dönüş akımı şeridi",
+          "page": 1,
+          "x": 768,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-27-A",
+      "items": [
+        {
+          "id": "LN-27-A-E1",
+          "title": "Mor lifli fide kökü",
+          "page": 1,
+          "x": 0,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": "Kökte yalnız sevk arabasındaki mor bağ ipinin lifleri var."
+        },
+        {
+          "id": "LN-27-A-E2",
+          "title": "İki kez delinmiş saksı etiketi",
+          "page": 1,
+          "x": 128,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-27-A-E3",
+          "title": "Sulama valfi kaydı",
+          "page": 1,
+          "x": 256,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-28-A",
+      "items": [
+        {
+          "id": "LN-28-A-E1",
+          "title": "Yeşil izli yedek anahtar",
+          "page": 1,
+          "x": 512,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": "Anahtar başında yalnız kulübe içindeki yeşil anahtar rafının boyası var."
+        },
+        {
+          "id": "LN-28-A-E2",
+          "title": "Çifte damgalı tur kartı",
+          "page": 1,
+          "x": 640,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-28-A-E3",
+          "title": "Anıt kapı sensörü",
+          "page": 1,
+          "x": 768,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-29-A",
+      "items": [
+        {
+          "id": "LN-29-A-E1",
+          "title": "Turuncu boyalı mapa",
+          "page": 1,
+          "x": 0,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": "Mapada yalnız rötuş sehpasındaki turuncu astarın izi var."
+        },
+        {
+          "id": "LN-29-A-E2",
+          "title": "Kazınmış yük etiketi",
+          "page": 1,
+          "x": 128,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-29-A-E3",
+          "title": "Vinç deneme grafiği",
+          "page": 1,
+          "x": 256,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-30-A",
+      "items": [
+        {
+          "id": "LN-30-A-E1",
+          "title": "Mavi yalıtımlı test fişi",
+          "page": 1,
+          "x": 512,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": "Fişte yalnız kontrol dolabının mavi yalıtım tozu var."
+        },
+        {
+          "id": "LN-30-A-E2",
+          "title": "İki rüzgâr çizelgesi",
+          "page": 1,
+          "x": 640,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-30-A-E3",
+          "title": "Hat deneme günlüğü",
+          "page": 1,
+          "x": 768,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-31-A",
+      "items": [
+        {
+          "id": "LN-31-A-E1",
+          "title": "Kopmuş astar şeridi",
+          "page": 1,
+          "x": 0,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": "Şeritte yalnız ayırma masasındaki mavi terzi tebeşirinin izi var."
+        },
+        {
+          "id": "LN-31-A-E2",
+          "title": "Yeniden basılmış oda etiketi",
+          "page": 1,
+          "x": 128,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-31-A-E3",
+          "title": "Yıkama program fişi",
+          "page": 1,
+          "x": 256,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-32-A",
+      "items": [
+        {
+          "id": "LN-32-A-E1",
+          "title": "Lifli kasa kartı kılıfı",
+          "page": 1,
+          "x": 512,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": "Kılıfta yalnız servis arabasının bordo örtüsüne ait lifler var."
+        },
+        {
+          "id": "LN-32-A-E2",
+          "title": "Düzeltilmiş kat listesi",
+          "page": 1,
+          "x": 640,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-32-A-E3",
+          "title": "Asansör durak günlüğü",
+          "page": 1,
+          "x": 768,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-33-A",
+      "items": [
+        {
+          "id": "LN-33-A-E1",
+          "title": "Mavi karbonlu dosya teli",
+          "page": 2,
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "Dosya telinde yalnız düzeltme masasındaki mavi karbonun izi var."
+        },
+        {
+          "id": "LN-33-A-E2",
+          "title": "Farklı delikli onam formu",
+          "page": 2,
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-33-A-E3",
+          "title": "Dönüş teslim fişi",
+          "page": 2,
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-34-A",
+      "items": [
+        {
+          "id": "LN-34-A-E1",
+          "title": "Çiçek toprağı lekeli zarf",
+          "page": 2,
+          "x": 512,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "Zarf kıvrımında yalnız posta kutusu altındaki saksının beyaz perlitleri var."
+        },
+        {
+          "id": "LN-34-A-E2",
+          "title": "Yeniden yapıştırılmış mühür",
+          "page": 2,
+          "x": 640,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-34-A-E3",
+          "title": "Avlu kapısı kayıt kartı",
+          "page": 2,
+          "x": 768,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-35-A",
+      "items": [
+        {
+          "id": "LN-35-A-E1",
+          "title": "Yeşil mumlu ikinci anahtar",
+          "page": 2,
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Anahtar ucunda yalnız emanet çekmecesi bakımında kullanılan yeşil mum var."
+        },
+        {
+          "id": "LN-35-A-E2",
+          "title": "Çift filigranlı sertifika",
+          "page": 2,
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-35-A-E3",
+          "title": "Çift kilit açılış kaydı",
+          "page": 2,
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-36-A",
+      "items": [
+        {
+          "id": "LN-36-A-E1",
+          "title": "Tozlu cam maşası",
+          "page": 2,
+          "x": 512,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Maşada yalnız soğuk işleme bölümünde kullanılan beyaz aşındırıcı toz var."
+        },
+        {
+          "id": "LN-36-A-E2",
+          "title": "Kırık cam parçaları",
+          "page": 2,
+          "x": 640,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-36-A-E3",
+          "title": "Fırın günlüğü",
+          "page": 2,
+          "x": 768,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-37-A",
+      "items": [
+        {
+          "id": "LN-37-A-E1",
+          "title": "Kırmızı iplikli tohum kabı",
+          "page": 2,
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": "Kapakta kalite bölmesinin kırmızı güvenlik ipliği var."
+        },
+        {
+          "id": "LN-37-A-E2",
+          "title": "Eski sınıflandırma etiketi",
+          "page": 2,
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-37-A-E3",
+          "title": "Nem cihazı raporu",
+          "page": 2,
+          "x": 256,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-38-A",
+      "items": [
+        {
+          "id": "LN-38-A-E1",
+          "title": "Elyaflı raf dosyası",
+          "page": 2,
+          "x": 512,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": "Raf kapısında bakım sandığının gri elyafı var."
+        },
+        {
+          "id": "LN-38-A-E2",
+          "title": "Yanmış dosya sıralaması",
+          "page": 2,
+          "x": 640,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-38-A-E3",
+          "title": "Alarm bakım listesi",
+          "page": 2,
+          "x": 768,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-39-A",
+      "items": [
+        {
+          "id": "LN-39-A-E1",
+          "title": "Çerçeveli deniz haritası",
+          "page": 2,
+          "x": 0,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": "Çerçevenin arkasında bakım masasının yeşil kâğıdı var."
+        },
+        {
+          "id": "LN-39-A-E2",
+          "title": "Sergi camı yansıması",
+          "page": 2,
+          "x": 128,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-39-A-E3",
+          "title": "Bakım teslim tarihi",
+          "page": 2,
+          "x": 256,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-40-A",
+      "items": [
+        {
+          "id": "LN-40-A-E1",
+          "title": "Bakır kahve değirmeni",
+          "page": 2,
+          "x": 512,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": "Değirmende kapalı servis dolabının koyu balmumu izi var."
+        },
+        {
+          "id": "LN-40-A-E2",
+          "title": "Islak mont kaydı",
+          "page": 2,
+          "x": 640,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-40-A-E3",
+          "title": "Asansör bakım günlüğü",
+          "page": 2,
+          "x": 768,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-41-A",
+      "items": [
+        {
+          "id": "LN-41-A-E1",
+          "title": "Çift delgili tahsilat makbuzu",
+          "page": 2,
+          "x": 0,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": "Makbuzda yalnız arka tahsilat masasının çift delgi izi var."
+        },
+        {
+          "id": "LN-41-A-E2",
+          "title": "El yazılı üyelik kayıtları",
+          "page": 2,
+          "x": 128,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-41-A-E3",
+          "title": "Banka teslim saati",
+          "page": 2,
+          "x": 256,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-42-A",
+      "items": [
+        {
+          "id": "LN-42-A-E1",
+          "title": "Boyası bulaşmış fidan etiketi",
+          "page": 2,
+          "x": 512,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": "Etikette karantina masasının soluk turuncu boyası var."
+        },
+        {
+          "id": "LN-42-A-E2",
+          "title": "Fidan ve yaprak raporu",
+          "page": 2,
+          "x": 640,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-42-A-E3",
+          "title": "Sulama çizelgesi",
+          "page": 2,
+          "x": 768,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-43-A",
+      "items": [
+        {
+          "id": "LN-43-A-E1",
+          "title": "Lacivert lifli baskı merdanesi",
+          "page": 2,
+          "x": 0,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": "Merdanede prova dolabına ait lacivert lif var."
+        },
+        {
+          "id": "LN-43-A-E2",
+          "title": "Yarım kalmış baskı",
+          "page": 2,
+          "x": 128,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-43-A-E3",
+          "title": "Pres elektrik sayacı",
+          "page": 2,
+          "x": 256,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-44-A",
+      "items": [
+        {
+          "id": "LN-44-A-E1",
+          "title": "Folyo izli batarya çıktısı",
+          "page": 2,
+          "x": 512,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": "Çıktıda prototip sunum masasının ince gümüş folyosu var."
+        },
+        {
+          "id": "LN-44-A-E2",
+          "title": "İç prova katmanı",
+          "page": 2,
+          "x": 640,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-44-A-E3",
+          "title": "Sunum aygıtı kaydı",
+          "page": 2,
+          "x": 768,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-45-A",
+      "items": [
+        {
+          "id": "LN-45-A-E1",
+          "title": "Mor balmumlu numune kutusu",
+          "page": 2,
+          "x": 0,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": "Taşıma kutusunda eski numune odasının mor balmumu izi var."
+        },
+        {
+          "id": "LN-45-A-E2",
+          "title": "Kaya kesiti fotoğrafı",
+          "page": 2,
+          "x": 128,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-45-A-E3",
+          "title": "Laboratuvar kabul kaydı",
+          "page": 2,
+          "x": 256,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-46-A",
+      "items": [
+        {
+          "id": "LN-46-A-E1",
+          "title": "Kızıl cilalı heykel tabanı",
+          "page": 2,
+          "x": 512,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": "Heykel tabanında özel bakım odasının kızıl cilası var."
+        },
+        {
+          "id": "LN-46-A-E2",
+          "title": "Üst kat ses kaydı",
+          "page": 2,
+          "x": 640,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-46-A-E3",
+          "title": "Cihaz sayaç kaydı",
+          "page": 2,
+          "x": 768,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-47-A",
+      "items": [
+        {
+          "id": "LN-47-A-E1",
+          "title": "Numara şeritli tutanak zarfı",
+          "page": 2,
+          "x": 0,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": "Zarf içinde kontrol masasının krem renkli numara şeridi var."
+        },
+        {
+          "id": "LN-47-A-E2",
+          "title": "Sayfa sayısı ve baskı izi",
+          "page": 2,
+          "x": 128,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-47-A-E3",
+          "title": "Gözlemci tartım çizelgesi",
+          "page": 2,
+          "x": 256,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-48-A",
+      "items": [
+        {
+          "id": "LN-48-A-E1",
+          "title": "Kırmızı lifli köprü maketi kutusu",
+          "page": 2,
+          "x": 512,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": "Kutuda yalnız montaj odasında kullanılan kırmızı kesim matı lifi var."
+        },
+        {
+          "id": "LN-48-A-E2",
+          "title": "Maket tabanı fotoğrafı",
+          "page": 2,
+          "x": 640,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-48-A-E3",
+          "title": "Asansör taşıma kaydı",
+          "page": 2,
+          "x": 768,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-49-A",
+      "items": [
+        {
+          "id": "LN-49-A-E1",
+          "title": "Mavi keçeli madalya",
+          "page": 3,
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "Arka kapakta temizlik kabininin mavi keçesi var."
+        },
+        {
+          "id": "LN-49-A-E2",
+          "title": "Kurdele düğümü fotoğrafı",
+          "page": 3,
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-49-A-E3",
+          "title": "Sergi ışık çizelgesi",
+          "page": 3,
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-50-A",
+      "items": [
+        {
+          "id": "LN-50-A-E1",
+          "title": "Yeşil izli porselen fincan",
+          "page": 3,
+          "x": 512,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "Şüpheli fincanın tabanında özel servis rafının yeşil işareti var."
+        },
+        {
+          "id": "LN-50-A-E2",
+          "title": "Çatlak kulp fotoğrafı",
+          "page": 3,
+          "x": 640,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-50-A-E3",
+          "title": "Servis teslim çizelgesi",
+          "page": 3,
+          "x": 768,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-01-B",
+      "items": [
+        {
+          "id": "LN-01-B-E1",
+          "title": "Sarı şeritli davetiye kutusu",
+          "page": 3,
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Boş kutuda afiş masasının sarı kâğıt şeridi var."
+        },
+        {
+          "id": "LN-01-B-E2",
+          "title": "İade kolisi çizelgesi",
+          "page": 3,
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-01-B-E3",
+          "title": "İ-07 çıkış kaydı",
+          "page": 3,
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-01-B-E4",
+          "title": "Kopuk davetiye köşesi",
+          "page": 3,
+          "x": 384,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-02-B",
+      "items": [
+        {
+          "id": "LN-02-B-E1",
+          "title": "Mavi lifli ada haritası",
+          "page": 3,
+          "x": 512,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Kenar dolgusundaki mavi lif tarama masasının kılıfıyla eşleşiyor."
+        },
+        {
+          "id": "LN-02-B-E2",
+          "title": "Filigran katalog fotoğrafı",
+          "page": 3,
+          "x": 640,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-02-B-E3",
+          "title": "Yazıcı işlem günlüğü",
+          "page": 3,
+          "x": 768,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-03-B",
+      "items": [
+        {
+          "id": "LN-03-B-E1",
+          "title": "Mor keçeli diyapazon çekmecesi",
+          "page": 3,
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": "Çekmece rayında prova masasının mor keçesi var."
+        },
+        {
+          "id": "LN-03-B-E2",
+          "title": "Kılıf teslim listesi",
+          "page": 3,
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-03-B-E3",
+          "title": "Koridor kamera kaydı",
+          "page": 3,
+          "x": 256,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-04-B",
+      "items": [
+        {
+          "id": "LN-04-B-E1",
+          "title": "Balmumu izli kukla makarası",
+          "page": 3,
+          "x": 512,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": "Makara yuvasında eğitim rafının beyaz balmumu kalmış."
+        },
+        {
+          "id": "LN-04-B-E2",
+          "title": "Dişli montaj çizimi",
+          "page": 3,
+          "x": 640,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-04-B-E3",
+          "title": "Sabah prova görüntüsü",
+          "page": 3,
+          "x": 768,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-05-B",
+      "items": [
+        {
+          "id": "LN-05-B-E1",
+          "title": "Yeşil kenarlı makbuz koçanı",
+          "page": 3,
+          "x": 0,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": "Yaprak kenarında paketleme tezgâhının yeşil yapışkanı var."
+        },
+        {
+          "id": "LN-05-B-E2",
+          "title": "Karbon izi nüshası",
+          "page": 3,
+          "x": 128,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-05-B-E3",
+          "title": "Banka teslim kaydı",
+          "page": 3,
+          "x": 256,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-06-B",
+      "items": [
+        {
+          "id": "LN-06-B-E1",
+          "title": "Pembe kil izli çini sandığı",
+          "page": 3,
+          "x": 512,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": "Sandık içinde kurutma tezgâhının açık pembe kil tozu var."
+        },
+        {
+          "id": "LN-06-B-E2",
+          "title": "Sandık kesit çizimi",
+          "page": 3,
+          "x": 640,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-06-B-E3",
+          "title": "Fırın soğuma kaydı",
+          "page": 3,
+          "x": 768,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-07-B",
+      "items": [
+        {
+          "id": "LN-07-B-E1",
+          "title": "Sarı astarlı tuval eki",
+          "page": 3,
+          "x": 0,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": "Tuval ekinde ortak hazırlık masasının sarı astarı var."
+        },
+        {
+          "id": "LN-07-B-E2",
+          "title": "Tuval arka gergisi",
+          "page": 3,
+          "x": 128,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-07-B-E3",
+          "title": "Kurutma çizelgesi",
+          "page": 3,
+          "x": 256,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-08-B",
+      "items": [
+        {
+          "id": "LN-08-B-E1",
+          "title": "Ağ lifli düdük çantası",
+          "page": 3,
+          "x": 512,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": "Çanta fermuarında numune masasının ince ağ lifi var."
+        },
+        {
+          "id": "LN-08-B-E2",
+          "title": "Numune torbası tartımı",
+          "page": 3,
+          "x": 640,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-08-B-E3",
+          "title": "Gözlem sayacı",
+          "page": 3,
+          "x": 768,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-09-B",
+      "items": [
+        {
+          "id": "LN-09-B-E1",
+          "title": "Karton lifli değirmen kaidesi",
+          "page": 3,
+          "x": 0,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": "Değirmen kaidesinde sevk masasının kahverengi karton lifi var."
+        },
+        {
+          "id": "LN-09-B-E2",
+          "title": "Fincanlık kutusu izi",
+          "page": 3,
+          "x": 128,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-09-B-E3",
+          "title": "Kavurma saati kaydı",
+          "page": 3,
+          "x": 256,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-10-B",
+      "items": [
+        {
+          "id": "LN-10-B-E1",
+          "title": "Folyo izli sertifika kılıfı",
+          "page": 3,
+          "x": 512,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": "Sertifika kılıfında etiketleme bölümünün turkuaz folyosu var."
+        },
+        {
+          "id": "LN-10-B-E2",
+          "title": "Kaide numarası fotoğrafı",
+          "page": 3,
+          "x": 640,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-10-B-E3",
+          "title": "Depo sıcaklık kaydı",
+          "page": 3,
+          "x": 768,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-11-B",
+      "items": [
+        {
+          "id": "LN-11-B-E1",
+          "title": "Kadro belgesi ve lastik izi",
+          "page": 3,
+          "x": 0,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": "Dolap eşiğinde teslim sepetinin mavi lastik izi var."
+        },
+        {
+          "id": "LN-11-B-E2",
+          "title": "Katlanmış servis fişi",
+          "page": 3,
+          "x": 128,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-11-B-E3",
+          "title": "Şişirme cihazı kaydı",
+          "page": 3,
+          "x": 256,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-12-B",
+      "items": [
+        {
+          "id": "LN-12-B-E1",
+          "title": "Gümüş iplikli pul albümü",
+          "page": 3,
+          "x": 512,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": "Albüm bandında satış hazırlık masasının gümüş ipliği var."
+        },
+        {
+          "id": "LN-12-B-E2",
+          "title": "Pul köşesi taraması",
+          "page": 3,
+          "x": 640,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-12-B-E3",
+          "title": "Tarayıcı kuyruğu",
+          "page": 3,
+          "x": 768,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-13-B",
+      "items": [
+        {
+          "id": "LN-13-B-E1",
+          "title": "Tebeşir tozlu sigorta",
+          "page": 3,
+          "x": 0,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": "Sigorta kapağında eğitim dolabının beyaz tebeşir tozu var."
+        },
+        {
+          "id": "LN-13-B-E2",
+          "title": "Sigorta sınır kartı",
+          "page": 3,
+          "x": 128,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-13-B-E3",
+          "title": "Deneme turu günlüğü",
+          "page": 3,
+          "x": 256,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-14-B",
+      "items": [
+        {
+          "id": "LN-14-B-E1",
+          "title": "Kırmızı derili damga yuvası",
+          "page": 3,
+          "x": 512,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": "Çekmece dibinde iade tezgâhının kırmızı deri kırpıntısı var."
+        },
+        {
+          "id": "LN-14-B-E2",
+          "title": "İade rulosu",
+          "page": 3,
+          "x": 640,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-14-B-E3",
+          "title": "Isıtıcı kapanış kaydı",
+          "page": 3,
+          "x": 768,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-15-B",
+      "items": [
+        {
+          "id": "LN-15-B-E1",
+          "title": "Sarı iplikli numune kavanozu",
+          "page": 4,
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "Kapak contasındaki sarı iplik karışım masasındaki elekten gelmiştir."
+        },
+        {
+          "id": "LN-15-B-E2",
+          "title": "Tane boyu örneği",
+          "page": 4,
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-15-B-E3",
+          "title": "Tartı hafıza dökümü",
+          "page": 4,
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-16-B",
+      "items": [
+        {
+          "id": "LN-16-B-E1",
+          "title": "Gri köpüklü amber ambalajı",
+          "page": 4,
+          "x": 512,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "Ambalaj tabanında ön inceleme tezgâhının gri köpüğü var."
+        },
+        {
+          "id": "LN-16-B-E2",
+          "title": "Gönderici kutu fotoğrafı",
+          "page": 4,
+          "x": 640,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-16-B-E3",
+          "title": "Teslim okuyucu kaydı",
+          "page": 4,
+          "x": 768,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-17-B",
+      "items": [
+        {
+          "id": "LN-17-B-E1",
+          "title": "Mor etiketli ses kartı kılıfı",
+          "page": 4,
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Kart kılıfında deneme masasının mor etiket izi var."
+        },
+        {
+          "id": "LN-17-B-E2",
+          "title": "Yeni soru kitapçığı",
+          "page": 4,
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-17-B-E3",
+          "title": "Yükleme günlüğü",
+          "page": 4,
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-18-B",
+      "items": [
+        {
+          "id": "LN-18-B-E1",
+          "title": "Lacivert lifli kupa ayağı",
+          "page": 4,
+          "x": 512,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Kupa ayağında bakım masasının lacivert kumaş lifi var."
+        },
+        {
+          "id": "LN-18-B-E2",
+          "title": "Paket bezleri sayımı",
+          "page": 4,
+          "x": 640,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-18-B-E3",
+          "title": "Salon ışık günlüğü",
+          "page": 4,
+          "x": 768,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-19-B",
+      "items": [
+        {
+          "id": "LN-19-B-E1",
+          "title": "Siyah lifli desen rulosu",
+          "page": 4,
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": "Rulo ucunda etiket masasının ince siyah lifi var."
+        },
+        {
+          "id": "LN-19-B-E2",
+          "title": "Tescil ölçü çizimi",
+          "page": 4,
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-19-B-E3",
+          "title": "Prova baskı kuyruğu",
+          "page": 4,
+          "x": 256,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-20-B",
+      "items": [
+        {
+          "id": "LN-20-B-E1",
+          "title": "Yeşil bağlı ipek şal",
+          "page": 4,
+          "x": 512,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": "Şal rafında sipariş masasının yeşil iplik bağı var."
+        },
+        {
+          "id": "LN-20-B-E2",
+          "title": "Çift düğümlü ambalaj",
+          "page": 4,
+          "x": 640,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-20-B-E3",
+          "title": "Kargo teslim kaydı",
+          "page": 4,
+          "x": 768,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-21-B",
+      "items": [
+        {
+          "id": "LN-21-B-E1",
+          "title": "Krem köpük izli mektup kılıfı",
+          "page": 4,
+          "x": 0,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": "Mektup kılıfında tarama masasının krem köpük izi var."
+        },
+        {
+          "id": "LN-21-B-E2",
+          "title": "Çerçeve ölçülü görüntü",
+          "page": 4,
+          "x": 128,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-21-B-E3",
+          "title": "Tarayıcı sayaç kaydı",
+          "page": 4,
+          "x": 256,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-22-B",
+      "items": [
+        {
+          "id": "LN-22-B-E1",
+          "title": "Turuncu köpüklü motor kapağı",
+          "page": 4,
+          "x": 512,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": "Motor kapağında eğitim çekmecesinin turuncu köpüğü var."
+        },
+        {
+          "id": "LN-22-B-E2",
+          "title": "Pervane denge raporu",
+          "page": 4,
+          "x": 640,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-22-B-E3",
+          "title": "Şarj cihazı günlüğü",
+          "page": 4,
+          "x": 768,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-23-B",
+      "items": [
+        {
+          "id": "LN-23-B-E1",
+          "title": "Mavi karbon izli ödeme tablosu",
+          "page": 4,
+          "x": 0,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": "Çıktıda düzeltme masasının ince mavi karbon izi var."
+        },
+        {
+          "id": "LN-23-B-E2",
+          "title": "Banka kabul dosyası",
+          "page": 4,
+          "x": 128,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-23-B-E3",
+          "title": "Dosya sürüm günlüğü",
+          "page": 4,
+          "x": 256,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-24-B",
+      "items": [
+        {
+          "id": "LN-24-B-E1",
+          "title": "Kırmızı vernikli numune zarfı",
+          "page": 4,
+          "x": 512,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": "Numune zarfında yeni ürün tezgâhının kırmızı verniği var."
+        },
+        {
+          "id": "LN-24-B-E2",
+          "title": "Arka yüz damar fotoğrafı",
+          "page": 4,
+          "x": 640,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-24-B-E3",
+          "title": "Kesim kaydı",
+          "page": 4,
+          "x": 768,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-25-B",
+      "items": [
+        {
+          "id": "LN-25-B-E1",
+          "title": "Keçeli kurma anahtarı çekmecesi",
+          "page": 4,
+          "x": 0,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": "Çekmece içinde servis masasının yeşil keçesi var."
+        },
+        {
+          "id": "LN-25-B-E2",
+          "title": "Metal izli yedek torbası",
+          "page": 4,
+          "x": 128,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-25-B-E3",
+          "title": "Gösteri hazırlık kaydı",
+          "page": 4,
+          "x": 256,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-26-B",
+      "items": [
+        {
+          "id": "LN-26-B-E1",
+          "title": "Desen kesimli kura tutanağı",
+          "page": 4,
+          "x": 512,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": "Tutanak kenarında yalnız sonuç masasında kullanılan desenli kesim izi var."
+        },
+        {
+          "id": "LN-26-B-E2",
+          "title": "Panayır logolu ödül bileti",
+          "page": 4,
+          "x": 640,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-26-B-E3",
+          "title": "Yayının kapanış karesi",
+          "page": 4,
+          "x": 768,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-27-B",
+      "items": [
+        {
+          "id": "LN-27-B-E1",
+          "title": "Numara şeritli kayıt kutusu",
+          "page": 4,
+          "x": 0,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": "Kayıt kutusundaki numara şeridi yalnız arşiv dinleme masasının makarasından kesilmiş."
+        },
+        {
+          "id": "LN-27-B-E2",
+          "title": "Eski istasyon anonsu",
+          "page": 4,
+          "x": 128,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-27-B-E3",
+          "title": "Arşiv erişim günlüğü",
+          "page": 4,
+          "x": 256,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-28-B",
+      "items": [
+        {
+          "id": "LN-28-B-E1",
+          "title": "Turkuaz düzeltmeli sipariş kapağı",
+          "page": 4,
+          "x": 512,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": "Sipariş kapağında yalnız menü düzeltme masasında kullanılan turkuaz düzeltme kâğıdı var."
+        },
+        {
+          "id": "LN-28-B-E2",
+          "title": "Konuk nüshası ve fatura",
+          "page": 4,
+          "x": 640,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-28-B-E3",
+          "title": "Tedarikçi teslim onayı",
+          "page": 4,
+          "x": 768,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-29-B",
+      "items": [
+        {
+          "id": "LN-29-B-E1",
+          "title": "Yuvarlak izli sahiplik formu",
+          "page": 4,
+          "x": 0,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": "Form arkasındaki yuvarlak iz yalnız görüşme masasındaki damga altlığına uyuyor."
+        },
+        {
+          "id": "LN-29-B-E2",
+          "title": "Tasma tokası fotoğrafı",
+          "page": 4,
+          "x": 128,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-29-B-E3",
+          "title": "Veteriner giriş kaydı",
+          "page": 4,
+          "x": 256,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-30-B",
+      "items": [
+        {
+          "id": "LN-30-B-E1",
+          "title": "Kareli ayraçlı kapama şeridi",
+          "page": 4,
+          "x": 512,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": "Sökülen şeritte yalnız numune çekmecesinde kullanılan kareli ayraç parçası var."
+        },
+        {
+          "id": "LN-30-B-E2",
+          "title": "Final teknik föyü",
+          "page": 4,
+          "x": 640,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-30-B-E3",
+          "title": "Giydirme odası teslim listesi",
+          "page": 4,
+          "x": 768,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-31-B",
+      "items": [
+        {
+          "id": "LN-31-B-E1",
+          "title": "Kırmızı lifli hamle kâğıdı",
+          "page": 5,
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "Birleştirme kenarında yalnız sonuç düzenleme masasındaki kırmızı altlık lifi var."
+        },
+        {
+          "id": "LN-31-B-E2",
+          "title": "Tur numaralı sonuç şeridi",
+          "page": 5,
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-31-B-E3",
+          "title": "Salon panosu fotoğrafı",
+          "page": 5,
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-32-B",
+      "items": [
+        {
+          "id": "LN-32-B-E1",
+          "title": "Keçe halkalı düdük muhafazası",
+          "page": 5,
+          "x": 512,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "Boş muhafazada yalnız ses deneme tablasındaki keçe halkası kalmış."
+        },
+        {
+          "id": "LN-32-B-E2",
+          "title": "Satış kutusu sayım kartı",
+          "page": 5,
+          "x": 640,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-32-B-E3",
+          "title": "İlk deneme videosu",
+          "page": 5,
+          "x": 768,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-33-B",
+      "items": [
+        {
+          "id": "LN-33-B-E1",
+          "title": "Pirinç küre ağırlığı",
+          "page": 5,
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Ağırlığın altına yalnız ziyaretçi kayıt masasında kullanılan lacivert form kartonu sıkışmış."
+        },
+        {
+          "id": "LN-33-B-E2",
+          "title": "Masa lambası fotoğrafları",
+          "page": 5,
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-33-B-E3",
+          "title": "Kubbe ve ofis kayıtları",
+          "page": 5,
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-34-B",
+      "items": [
+        {
+          "id": "LN-34-B-E1",
+          "title": "Üçgen delikli tur kartı",
+          "page": 5,
+          "x": 512,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Fazladan kartların üzerinde yalnız kayıt sonlandırma masasındaki üçgen delgi izi var."
+        },
+        {
+          "id": "LN-34-B-E2",
+          "title": "Parkur haritası",
+          "page": 5,
+          "x": 640,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-34-B-E3",
+          "title": "Parkur açılış fotoğrafları",
+          "page": 5,
+          "x": 768,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-35-B",
+      "items": [
+        {
+          "id": "LN-35-B-E1",
+          "title": "Gümüş benekli broş kılıfı",
+          "page": 5,
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": "Kılıftaki gümüş benek yalnız aksesuar sayım masasının astarında bulunuyor."
+        },
+        {
+          "id": "LN-35-B-E2",
+          "title": "Raf etiketli prova fotoğrafı",
+          "page": 5,
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-35-B-E3",
+          "title": "İmzalı ödünç listesi",
+          "page": 5,
+          "x": 256,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-36-B",
+      "items": [
+        {
+          "id": "LN-36-B-E1",
+          "title": "Beyaz bantlı teslim fotoğrafı",
+          "page": 5,
+          "x": 512,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": "Fotoğrafın basılı kenarında yalnız itiraz hazırlama masasındaki beyaz köşe bandı var."
+        },
+        {
+          "id": "LN-36-B-E2",
+          "title": "Buz eseri taban işareti",
+          "page": 5,
+          "x": 640,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-36-B-E3",
+          "title": "Prova pankartı fotoğrafı",
+          "page": 5,
+          "x": 768,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-37-B",
+      "items": [
+        {
+          "id": "LN-37-B-E1",
+          "title": "Mor kartlı minyatür halı",
+          "page": 5,
+          "x": 0,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": "Kenar ipliğine yalnız başvuru düzeltme masasındaki mor numune kartı takılmış."
+        },
+        {
+          "id": "LN-37-B-E2",
+          "title": "Dikiş ve düğüm örneği",
+          "page": 5,
+          "x": 128,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-37-B-E3",
+          "title": "Atölye sergi fotoğrafı",
+          "page": 5,
+          "x": 256,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-38-B",
+      "items": [
+        {
+          "id": "LN-38-B-E1",
+          "title": "Sarı şeritli anons klipsi",
+          "page": 5,
+          "x": 512,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": "Metin klipsinde yalnız yayın planı masasındaki sarı kod şeridi var."
+        },
+        {
+          "id": "LN-38-B-E2",
+          "title": "Basılı anons sürümü",
+          "page": 5,
+          "x": 640,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-38-B-E3",
+          "title": "Stüdyo giriş görüntüsü",
+          "page": 5,
+          "x": 768,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-39-B",
+      "items": [
+        {
+          "id": "LN-39-B-E1",
+          "title": "Cetvel gölgeli sayfa kopyası",
+          "page": 5,
+          "x": 0,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": "Sızan kopyada yalnız prova inceleme masasının saydam cetvelindeki kırık köşe gölgesi var."
+        },
+        {
+          "id": "LN-39-B-E2",
+          "title": "Yön oklu taslak katman",
+          "page": 5,
+          "x": 128,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-39-B-E3",
+          "title": "Dosya kabul e-postası",
+          "page": 5,
+          "x": 256,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-40-B",
+      "items": [
+        {
+          "id": "LN-40-B-E1",
+          "title": "Yeşil lifli kristal kupa",
+          "page": 5,
+          "x": 512,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": "Kupa tabanında yalnız sözleşme inceleme masasının koyu yeşil dosya lifi var."
+        },
+        {
+          "id": "LN-40-B-E2",
+          "title": "Eski tartışma tutanağı",
+          "page": 5,
+          "x": 640,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-40-B-E3",
+          "title": "Kapı görüşme çizelgesi",
+          "page": 5,
+          "x": 768,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-41-B",
+      "items": [
+        {
+          "id": "LN-41-B-E1",
+          "title": "Mavi kılavuzlu çözüm kartı",
+          "page": 5,
+          "x": 0,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": "Kart görüntüsünde yalnız çözüm kontrol masasının köşesindeki mavi kılavuz çizgisi seçiliyor."
+        },
+        {
+          "id": "LN-41-B-E2",
+          "title": "Broşür ve sembol karşılaştırması",
+          "page": 5,
+          "x": 128,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-41-B-E3",
+          "title": "Deneme odası takvimi",
+          "page": 5,
+          "x": 256,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-42-B",
+      "items": [
+        {
+          "id": "LN-42-B-E1",
+          "title": "Tırtıklı ihlal etiketi",
+          "page": 5,
+          "x": 512,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": "İhlal etiketinde yalnız puan derleme masasındaki tırtıklı kesiciye uyan kenar izi var."
+        },
+        {
+          "id": "LN-42-B-E2",
+          "title": "Eğitim turu kod kartı",
+          "page": 5,
+          "x": 640,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-42-B-E3",
+          "title": "Kıyı ve finiş fotoğrafları",
+          "page": 5,
+          "x": 768,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-43-B",
+      "items": [
+        {
+          "id": "LN-43-B-E1",
+          "title": "Sarı şeritli hasar fotoğrafı",
+          "page": 5,
+          "x": 0,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": "Hasar fotoğrafının kenarındaki sarı cilt şeridi yalnız değerlendirme masasının dosya grubuna ait."
+        },
+        {
+          "id": "LN-43-B-E2",
+          "title": "Pelerin dikişi ve düğmesi",
+          "page": 5,
+          "x": 128,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-43-B-E3",
+          "title": "Temizlik kabul kaydı",
+          "page": 5,
+          "x": 256,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-44-B",
+      "items": [
+        {
+          "id": "LN-44-B-E1",
+          "title": "Cetvel gölgeli oran kartı",
+          "page": 5,
+          "x": 512,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": "Sızan görüntünün kenarında yalnız deneme inceleme masasındaki halkalı ölçüm cetvelinin gölgesi var."
+        },
+        {
+          "id": "LN-44-B-E2",
+          "title": "Düzeltilmiş deneme numarası",
+          "page": 5,
+          "x": 640,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-44-B-E3",
+          "title": "Numune teslim kaydı",
+          "page": 5,
+          "x": 768,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-45-B",
+      "items": [
+        {
+          "id": "LN-45-B-E1",
+          "title": "Oval delikli şikâyet kartı",
+          "page": 5,
+          "x": 0,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": "Şikâyet kartında yalnız rezervasyon düzeltme masasındaki oval delik kalıbı var."
+        },
+        {
+          "id": "LN-45-B-E2",
+          "title": "Eski peron simgesi",
+          "page": 5,
+          "x": 128,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-45-B-E3",
+          "title": "Firma onay e-postası",
+          "page": 5,
+          "x": 256,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-46-B",
+      "items": [
+        {
+          "id": "LN-46-B-E1",
+          "title": "Kare izli yazışma nüshası",
+          "page": 5,
+          "x": 512,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": "Tehdit nüshasında yalnız etkinlik gözden geçirme masasındaki kare baskı işareti bulunuyor."
+        },
+        {
+          "id": "LN-46-B-E2",
+          "title": "Yanıt numaraları sayfası",
+          "page": 5,
+          "x": 640,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-46-B-E3",
+          "title": "Toplantı takvimi",
+          "page": 5,
+          "x": 768,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-47-B",
+      "items": [
+        {
+          "id": "LN-47-B-E1",
+          "title": "Yeşil izli rüzgâr çizelgesi",
+          "page": 6,
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "Çizelge kenarında yalnız başvuru hazırlama masasının yeşil cetvel izi var."
+        },
+        {
+          "id": "LN-47-B-E2",
+          "title": "Eski sensör kodu",
+          "page": 6,
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-47-B-E3",
+          "title": "Bağımsız liman kaydı",
+          "page": 6,
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-48-B",
+      "items": [
+        {
+          "id": "LN-48-B-E1",
+          "title": "Sarı damgalı iptal formu",
+          "page": 6,
+          "x": 512,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": "İptal formunun üzerinde yalnız program değerlendirme masasındaki sarı ayırıcı damga var."
+        },
+        {
+          "id": "LN-48-B-E2",
+          "title": "Final notaları ve eser kodu",
+          "page": 6,
+          "x": 640,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-48-B-E3",
+          "title": "Nota teslim tarihi",
+          "page": 6,
+          "x": 768,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-49-B",
+      "items": [
+        {
+          "id": "LN-49-B-E1",
+          "title": "Kızıl köşeli pusula ayağı",
+          "page": 6,
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Pusula ayağında yalnız ortaklık denetim masasının koyu kızıl dosya köşesi var."
+        },
+        {
+          "id": "LN-49-B-E2",
+          "title": "Eski oda yerleşimi",
+          "page": 6,
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-49-B-E3",
+          "title": "Denetim takvimi",
+          "page": 6,
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "LN-50-B",
+      "items": [
+        {
+          "id": "LN-50-B-E1",
+          "title": "Lacivert köşeli göktaşı baskısı",
+          "page": 6,
+          "x": 512,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": "Başvuru baskısında yalnız değerlendirme provasının üstüne konan lacivert kadraj köşesinin izi var."
+        },
+        {
+          "id": "LN-50-B-E2",
+          "title": "Konser ve gökyüzü çizelgesi",
+          "page": 6,
+          "x": 640,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        },
+        {
+          "id": "LN-50-B-E3",
+          "title": "Dernek gözlem günlüğü",
+          "page": 6,
+          "x": 768,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "detail": ""
+        }
+      ]
+    }
+  ]
+}

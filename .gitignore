@@ -1,0 +1,66 @@
+# Unity-generated caches and local editor settings
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Vv]ersions/
+**/[Oo]utput/
+**/node_modules/
+**/.vs/
+**/.idea/
+**/__pycache__/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.suo
+*.pidb
+*.booproj
+*.opendb
+*.VC.db
+
+# Build packages, archives and logs
+*.apk
+*.aab
+*.exe
+*.pdb
+*.zip
+*.7z
+*.rar
+*.log
+*.tmp
+*.bak
+
+# Credentials and signing material
+.env
+.env.*
+*.keystore
+*.jks
+*.pfx
+*.p12
+*.pem
+*.key
+**/credentials.json
+**/secrets.json
+
+# Local automation instructions and captured evidence/backups
+**/.agents/
+**/.codex/
+**/.playwright-cli/
+**/.playwright-mcp/
+**/AGENTS.md
+**/CALISMA_KURALLARI.md
+**/.cbmignore
+**/kanitlar/
+**/onceki-surum*/
+**/yedek-*/
+**/model_report.json
+**/model_report.json.meta
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

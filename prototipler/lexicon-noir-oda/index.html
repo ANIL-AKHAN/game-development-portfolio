@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="tr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#173243"><title>Lexicon Noir · Oda keşfi</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<link rel="stylesheet" href="vector.css">
+<main id="game" aria-label="Lexicon Noir oda keşfi demosu">
+  <div id="viewport" aria-label="Olay yeri. Kaydırarak gezin, eşyaya dokunun.">
+    <div id="world">
+
+    </div>
+  </div>
+  <header><div class="case"><span>LEXICON NOIR <small>ODA DEMOSU</small></span><strong>Vaka 01 · Çalışma Odası</strong></div><button id="menuButton" class="round" aria-label="Menü">☰</button></header>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="hint">Kaydır · Yakınlaş · Eşyaya dokun</div>
+  <footer><button id="bagButton">▱ <span>Dosya</span> <b id="count">0/3</b></button><div class="zoom"><button id="zoomOut" aria-label="Uzaklaş">−</button><button id="resetView" aria-label="Görünümü sıfırla">1×</button><button id="zoomIn" aria-label="Yakınlaş">+</button></div></footer>
+  <div class="travel" aria-hidden="true"><i id="travelPosition"></i></div>
+  <dialog id="sheet"><div class="sheetHead"><span id="sheetTag">İNCELEME</span><button id="closeSheet" class="round" aria-label="Kapat">×</button></div><h2 id="sheetTitle"></h2><p id="sheetText"></p><div id="sheetContent"></div><button id="sheetAction" class="primary">Dosyaya ekle</button></dialog>
+</main>
+<script src="vendor/gsap.min.js"></script>
+<script type="module" src="game.js"></script>
+</body></html>

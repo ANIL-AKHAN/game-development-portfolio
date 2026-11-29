@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>New Star Legacy · Demo</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; height: 100%; background: #303536; color: #fafafa; }
+    body { display: grid; place-items: center; font: 16px system-ui, sans-serif; overflow: hidden; }
+    #game { position: relative; width: min(100vw, 50dvh); height: min(200vw, 100dvh); background: #303536; }
+    canvas { display: block; width: 100%; height: 100%; outline: none; touch-action: none; }
+    #status { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; background: #303536; padding: 24px; }
+    #status[hidden] { display: none; }
+    progress { width: 240px; height: 12px; accent-color: #f5cf61; }
+    #message { max-width: 320px; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <main id="game" aria-label="New Star Legacy oyun alanı">
+    <canvas id="unity-canvas" width="{{{ WIDTH }}}" height="{{{ HEIGHT }}}" tabindex="0" aria-label="New Star Legacy futbol oyunu"></canvas>
+    <section id="status" aria-live="polite">
+      <h1>NEW STAR LEGACY</h1>
+      <p id="message">Oyun yükleniyor…</p>
+      <progress id="progress" max="1" value="0"></progress>
+    </section>
+  </main>
+  <script src="Build/{{{ LOADER_FILENAME }}}"></script>
+  <script>
+    const canvas = document.getElementById('unity-canvas');
+    const status = document.getElementById('status');
+    const message = document.getElementById('message');
+    const config = {
+      dataUrl: 'Build/{{{ DATA_FILENAME }}}',
+      frameworkUrl: 'Build/{{{ FRAMEWORK_FILENAME }}}',
+      codeUrl: 'Build/{{{ CODE_FILENAME }}}',
+      streamingAssetsUrl: 'StreamingAssets',
+      companyName: 'Demo Oyun',
+      productName: 'New Star Legacy',
+      productVersion: '0.1',
+      autoSyncPersistentDataPath: true,
+      matchWebGLToCanvasSize: true,
+      showBanner: (text, type) => {
+        if (type === 'error') { message.textContent = text; status.hidden = false; }
+        console[type === 'error' ? 'error' : 'warn'](text);
+      }
+    };
+    createUnityInstance(canvas, config, progress => {
+      document.getElementById('progress').value = progress;
+    }).then(instance => {
+      window.g03Unity = instance;
+      status.hidden = true;
+      canvas.focus();
+    }).catch(error => {
+      message.textContent = 'Oyun açılamadı. Sayfayı yenileyip tekrar dene.';
+      console.error(error);
+    });
+  </script>
+</body>
+</html>

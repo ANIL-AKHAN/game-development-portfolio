@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 1,
+  "props": [
+    {
+      "id": "cart-wheel",
+      "roomId": "room-05",
+      "originalResource": "ExpandedRoomMotion/Tiles/cart-wheel",
+      "cleanResource": null,
+      "rect": {
+        "x": 0.6261355695317959,
+        "y": 0.6333030027297544,
+        "w": 0.07197763801537387,
+        "h": 0.09918107370336669
+      }
+    },
+    {
+      "id": "clock-hands",
+      "roomId": "room-05",
+      "originalResource": "ExpandedRoomMotion/Tiles/clock-hands",
+      "cleanResource": "ExpandedRoomMotion/Tiles/clock-hands-under",
+      "rect": {
+        "x": 0.3305380852550664,
+        "y": 0.10737033666969972,
+        "w": 0.1334730957372467,
+        "h": 0.09099181073703366
+      }
+    },
+    {
+      "id": "life-ring",
+      "roomId": "room-06",
+      "originalResource": "ExpandedRoomMotion/Tiles/life-ring",
+      "cleanResource": "ExpandedRoomMotion/Tiles/life-ring-under",
+      "rect": {
+        "x": 0.36757512229210343,
+        "y": 0.34576888080072793,
+        "w": 0.07686932215234102,
+        "h": 0.1483166515013649
+      }
+    },
+    {
+      "id": "blind-pull",
+      "roomId": "room-06",
+      "originalResource": "ExpandedRoomMotion/Tiles/blind-pull",
+      "cleanResource": "ExpandedRoomMotion/Tiles/blind-pull-under",
+      "rect": {
+        "x": 0.10761705101327743,
+        "y": 0.36942675159235666,
+        "w": 0.04472396925227114,
+        "h": 0.0646041856232939
+      }
+    },
+    {
+      "id": "wall-cable",
+      "roomId": "room-07",
+      "originalResource": "ExpandedRoomMotion/Tiles/wall-cable",
+      "cleanResource": "ExpandedRoomMotion/Tiles/wall-cable-under",
+      "rect": {
+        "x": 0.6399162595952547,
+        "y": 0.1848816029143898,
+        "w": 0.1060711793440335,
+        "h": 0.2987249544626594
+      }
+    },
+    {
+      "id": "airport-plant",
+      "roomId": "room-08",
+      "originalResource": "ExpandedRoomMotion/Tiles/airport-plant",
+      "cleanResource": "ExpandedRoomMotion/Tiles/airport-plant-under",
+      "rect": {
+        "x": 0.45625,
+        "y": 0.15100671140939598,
+        "w": 0.16761363636363635,
+        "h": 0.18344519015659955
+      }
+    },
+    {
+      "id": "airport-cart-wheel",
+      "roomId": "room-08",
+      "originalResource": "ExpandedRoomMotion/Tiles/airport-cart-wheel",
+      "cleanResource": null,
+      "rect": {
+        "x": 0.14829545454545454,
+        "y": 0.7237136465324385,
+        "w": 0.06136363636363636,
+        "h": 0.11521252796420582
+      }
+    },
+    {
+      "id": "taxi-receiver",
+      "roomId": "room-09",
+      "originalResource": "ExpandedRoomMotion/Tiles/taxi-receiver",
+      "cleanResource": "ExpandedRoomMotion/Tiles/taxi-receiver-under",
+      "rect": {
+        "x": 0.740909090909091,
+        "y": 0.33557046979865773,
+        "w": 0.08693181818181818,
+        "h": 0.08165548098434004
+      }
+    },
+    {
+      "id": "clock-pendulum",
+      "roomId": "room-10",
+      "originalResource": "ExpandedRoomMotion/Tiles/clock-pendulum",
+      "cleanResource": "ExpandedRoomMotion/Tiles/clock-pendulum-under",
+      "rect": {
+        "x": 0.7366310160427807,
+        "y": 0.3006660323501427,
+        "w": 0.06885026737967914,
+        "h": 0.2226450999048525
+      }
+    },
+    {
+      "id": "shelf-cog",
+      "roomId": "room-10",
+      "originalResource": "ExpandedRoomMotion/Tiles/shelf-cog",
+      "cleanResource": "ExpandedRoomMotion/Tiles/shelf-cog-under",
+      "rect": {
+        "x": 0.31684491978609625,
+        "y": 0.14843006660323502,
+        "w": 0.07419786096256685,
+        "h": 0.11132254995242626
+      }
+    },
+    {
+      "id": "sewing-wheel",
+      "roomId": "room-11",
+      "originalResource": "ExpandedRoomMotion/Tiles/sewing-wheel",
+      "cleanResource": "ExpandedRoomMotion/Tiles/sewing-wheel-under",
+      "rect": {
+        "x": 0.11764705882352941,
+        "y": 0.439581351094196,
+        "w": 0.07085561497326204,
+        "h": 0.14081826831588962
+      }
+    },
+    {
+      "id": "paper-pattern",
+      "roomId": "room-11",
+      "originalResource": "ExpandedRoomMotion/Tiles/paper-pattern",
+      "cleanResource": "ExpandedRoomMotion/Tiles/paper-pattern-under",
+      "rect": {
+        "x": 0.8816844919786097,
+        "y": 0.19314938154138916,
+        "w": 0.10561497326203209,
+        "h": 0.2274024738344434
+      }
+    },
+    {
+      "id": "printing-wheel",
+      "roomId": "room-12",
+      "originalResource": "ExpandedRoomMotion/Tiles/printing-wheel",
+      "cleanResource": "ExpandedRoomMotion/Tiles/printing-wheel-under",
+      "rect": {
+        "x": 0.6875834445927904,
+        "y": 0.2542857142857143,
+        "w": 0.14085447263017356,
+        "h": 0.29904761904761906
+      }
+    },
+    {
+      "id": "ink-roller",
+      "roomId": "room-12",
+      "originalResource": "ExpandedRoomMotion/Tiles/ink-roller",
+      "cleanResource": "ExpandedRoomMotion/Tiles/ink-roller-under",
+      "rect": {
+        "x": 0.14552736982643524,
+        "y": 0.6495238095238095,
+        "w": 0.11014686248331108,
+        "h": 0.1180952380952381
+      }
+    },
+    {
+      "id": "pottery-wheel",
+      "roomId": "room-13",
+      "originalResource": "ExpandedRoomMotion/Tiles/pottery-wheel",
+      "cleanResource": null,
+      "rect": {
+        "x": 0.13033175355450238,
+        "y": 0.5064377682403434,
+        "w": 0.17713270142180096,
+        "h": 0.10515021459227468
+      }
+    },
+    {
+      "id": "pottery-ivy",
+      "roomId": "room-13",
+      "originalResource": "ExpandedRoomMotion/Tiles/pottery-ivy",
+      "cleanResource": "ExpandedRoomMotion/Tiles/pottery-ivy-under",
+      "rect": {
+        "x": 0.08530805687203792,
+        "y": 0.06437768240343347,
+        "w": 0.08708530805687204,
+        "h": 0.17060085836909872
+      }
+    },
+    {
+      "id": "hanging-photo",
+      "roomId": "room-14",
+      "originalResource": "ExpandedRoomMotion/Tiles/hanging-photo",
+      "cleanResource": "ExpandedRoomMotion/Tiles/hanging-photo-under",
+      "rect": {
+        "x": 0.6563981042654028,
+        "y": 0.02467811158798283,
+        "w": 0.14336492890995262,
+        "h": 0.2349785407725322
+      }
+    },
+    {
+      "id": "enlarger-knob",
+      "roomId": "room-14",
+      "originalResource": "ExpandedRoomMotion/Tiles/enlarger-knob",
+      "cleanResource": null,
+      "rect": {
+        "x": 0.4822274881516588,
+        "y": 0.18669527896995708,
+        "w": 0.04739336492890995,
+        "h": 0.09871244635193133
+      }
+    },
+    {
+      "id": "antique-globe-ring",
+      "roomId": "room-15",
+      "originalResource": "ExpandedRoomMotion/Tiles/antique-globe-ring",
+      "cleanResource": "ExpandedRoomMotion/Tiles/antique-globe-ring-under",
+      "rect": {
+        "x": 0.4945054945054945,
+        "y": 0.38796296296296295,
+        "w": 0.09958791208791208,
+        "h": 0.10925925925925926
+      }
+    },
+    {
+      "id": "trunk-latch",
+      "roomId": "room-15",
+      "originalResource": "ExpandedRoomMotion/Tiles/trunk-latch",
+      "cleanResource": "ExpandedRoomMotion/Tiles/trunk-latch-under",
+      "rect": {
+        "x": 0.7651098901098901,
+        "y": 0.6564814814814814,
+        "w": 0.050824175824175824,
+        "h": 0.08148148148148149
+      }
+    },
+    {
+      "id": "copper-pan",
+      "roomId": "room-16",
+      "originalResource": "ExpandedRoomMotion/Tiles/copper-pan",
+      "cleanResource": "ExpandedRoomMotion/Tiles/copper-pan-under",
+      "rect": {
+        "x": 0.4519230769230769,
+        "y": 0.062037037037037036,
+        "w": 0.07005494505494506,
+        "h": 0.15
+      }
+    },
+    {
+      "id": "rolling-pin",
+      "roomId": "room-16",
+      "originalResource": "ExpandedRoomMotion/Tiles/rolling-pin",
+      "cleanResource": "ExpandedRoomMotion/Tiles/rolling-pin-under",
+      "rect": {
+        "x": 0.27884615384615385,
+        "y": 0.4981481481481482,
+        "w": 0.125,
+        "h": 0.07314814814814814
+      }
+    },
+    {
+      "id": "oven-handle",
+      "roomId": "room-16",
+      "originalResource": "ExpandedRoomMotion/Tiles/oven-handle",
+      "cleanResource": "ExpandedRoomMotion/Tiles/oven-handle-under",
+      "rect": {
+        "x": 0.657967032967033,
+        "y": 0.2953703703703704,
+        "w": 0.06799450549450549,
+        "h": 0.05740740740740741
+      }
+    },
+    {
+      "id": "ribbon-reel",
+      "roomId": "room-17",
+      "originalResource": "ExpandedRoomMotion/Tiles/ribbon-reel",
+      "cleanResource": null,
+      "rect": {
+        "x": 0.8098833218943033,
+        "y": 0.06765523632993513,
+        "w": 0.055593685655456415,
+        "h": 0.09916589434661724
+      }
+    },
+    {
+      "id": "lavender-bunch",
+      "roomId": "room-17",
+      "originalResource": "ExpandedRoomMotion/Tiles/lavender-bunch",
+      "cleanResource": "ExpandedRoomMotion/Tiles/lavender-bunch-under",
+      "rect": {
+        "x": 0.15099519560741248,
+        "y": 0.3938832252085264,
+        "w": 0.12560054907343857,
+        "h": 0.1788693234476367
+      }
+    },
+    {
+      "id": "bookseller-globe",
+      "roomId": "room-18",
+      "originalResource": "ExpandedRoomMotion/Tiles/bookseller-globe",
+      "cleanResource": null,
+      "rect": {
+        "x": 0.08482400461627236,
+        "y": 0.26460859977949286,
+        "w": 0.12637045585689555,
+        "h": 0.25468577728776187
+      }
+    },
+    {
+      "id": "scale-pan",
+      "roomId": "room-19",
+      "originalResource": "ExpandedRoomMotion/Tiles/scale-pan",
+      "cleanResource": "ExpandedRoomMotion/Tiles/scale-pan-under",
+      "rect": {
+        "x": 0.1426096997690531,
+        "y": 0.17180616740088106,
+        "w": 0.1403002309468822,
+        "h": 0.1960352422907489
+      }
+    },
+    {
+      "id": "tap-handle",
+      "roomId": "room-19",
+      "originalResource": "ExpandedRoomMotion/Tiles/tap-handle",
+      "cleanResource": "ExpandedRoomMotion/Tiles/tap-handle-under",
+      "rect": {
+        "x": 0.9330254041570438,
+        "y": 0.3370044052863436,
+        "w": 0.054272517321016164,
+        "h": 0.06607929515418502
+      }
+    },
+    {
+      "id": "restoration-lamp",
+      "roomId": "room-20",
+      "originalResource": "ExpandedRoomMotion/Tiles/restoration-lamp",
+      "cleanResource": "ExpandedRoomMotion/Tiles/restoration-lamp-under",
+      "rect": {
+        "x": 0.3137665967854647,
+        "y": 0.3202911737943585,
+        "w": 0.103424178895877,
+        "h": 0.12738853503184713
+      }
+    },
+    {
+      "id": "restoration-plant",
+      "roomId": "room-20",
+      "originalResource": "ExpandedRoomMotion/Tiles/restoration-plant",
+      "cleanResource": "ExpandedRoomMotion/Tiles/restoration-plant-under",
+      "rect": {
+        "x": 0.3836477987421384,
+        "y": 0.2256596906278435,
+        "w": 0.103424178895877,
+        "h": 0.1292083712465878
+      }
+    },
+    {
+      "id": "easel-adjustment",
+      "roomId": "room-20",
+      "originalResource": "ExpandedRoomMotion/Tiles/easel-adjustment",
+      "cleanResource": null,
+      "rect": {
+        "x": 0.556953179594689,
+        "y": 0.17015468607825296,
+        "w": 0.06848357791754019,
+        "h": 0.06369426751592357
+      }
+    },
+    {
+      "id": "tape-reel",
+      "roomId": "room-21",
+      "originalResource": "ExpandedRoomMotion/Tiles/tape-reel",
+      "cleanResource": null,
+      "rect": {
+        "x": 0.05870020964360587,
+        "y": 0.12010919017288443,
+        "w": 0.1222921034241789,
+        "h": 0.1737943585077343
+      }
+    },
+    {
+      "id": "radio-microphone",
+      "roomId": "room-21",
+      "originalResource": "ExpandedRoomMotion/Tiles/radio-microphone",
+      "cleanResource": "ExpandedRoomMotion/Tiles/radio-microphone-under",
+      "rect": {
+        "x": 0.7519217330538085,
+        "y": 0.31210191082802546,
+        "w": 0.08525506638714186,
+        "h": 0.1510464058234759
+      }
+    },
+    {
+      "id": "music-sheet",
+      "roomId": "room-22",
+      "originalResource": "ExpandedRoomMotion/Tiles/music-sheet",
+      "cleanResource": "ExpandedRoomMotion/Tiles/music-sheet-under",
+      "rect": {
+        "x": 0.41660851360781576,
+        "y": 0.3843351548269581,
+        "w": 0.17725052337752967,
+        "h": 0.15300546448087432
+      }
+    },
+    {
+      "id": "rehearsal-plant",
+      "roomId": "room-22",
+      "originalResource": "ExpandedRoomMotion/Tiles/rehearsal-plant",
+      "cleanResource": "ExpandedRoomMotion/Tiles/rehearsal-plant-under",
+      "rect": {
+        "x": 0.4200976971388695,
+        "y": 0.19398907103825136,
+        "w": 0.13189113747383113,
+        "h": 0.15300546448087432
+      }
+    },
+    {
+      "id": "archive-wheel",
+      "roomId": "room-23",
+      "originalResource": "ExpandedRoomMotion/Tiles/archive-wheel",
+      "cleanResource": "ExpandedRoomMotion/Tiles/archive-wheel-under",
+      "rect": {
+        "x": 0.048295454545454544,
+        "y": 0.3478747203579418,
+        "w": 0.08181818181818182,
+        "h": 0.22706935123042504
+      }
+    },
+    {
+      "id": "archive-globe",
+      "roomId": "room-23",
+      "originalResource": "ExpandedRoomMotion/Tiles/archive-globe",
+      "cleanResource": null,
+      "rect": {
+        "x": 0.90625,
+        "y": 0.2181208053691275,
+        "w": 0.08977272727272727,
+        "h": 0.20134228187919462
+      }
+    },
+    {
+      "id": "telescope-wheel",
+      "roomId": "room-24",
+      "originalResource": "ExpandedRoomMotion/Tiles/telescope-wheel",
+      "cleanResource": "ExpandedRoomMotion/Tiles/telescope-wheel-under",
+      "rect": {
+        "x": 0.4903409090909091,
+        "y": 0.31208053691275167,
+        "w": 0.09375,
+        "h": 0.18568232662192394
+      }
+    },
+    {
+      "id": "lens-case-latch",
+      "roomId": "room-24",
+      "originalResource": "ExpandedRoomMotion/Tiles/lens-case-latch",
+      "cleanResource": "ExpandedRoomMotion/Tiles/lens-case-latch-under",
+      "rect": {
+        "x": 0.7818181818181819,
+        "y": 0.6241610738255033,
+        "w": 0.03920454545454546,
+        "h": 0.07718120805369127
+      }
+    },
+    {
+      "id": "current-gauge",
+      "roomId": "room-25",
+      "originalResource": "ExpandedRoomMotion/Tiles/current-gauge",
+      "cleanResource": "ExpandedRoomMotion/Tiles/current-gauge-under",
+      "rect": {
+        "x": 0.03656998738965952,
+        "y": 0.53125,
+        "w": 0.046027742749054225,
+        "h": 0.07963709677419355
+      }
+    },
+    {
+      "id": "wisteria",
+      "roomId": "room-26",
+      "originalResource": "ExpandedRoomMotion/Tiles/wisteria",
+      "cleanResource": "ExpandedRoomMotion/Tiles/wisteria-under",
+      "rect": {
+        "x": 0.21185372005044137,
+        "y": 0.03024193548387097,
+        "w": 0.0807061790668348,
+        "h": 0.19153225806451613
+      }
+    },
+    {
+      "id": "garden-cart-wheel",
+      "roomId": "room-26",
+      "originalResource": "ExpandedRoomMotion/Tiles/garden-cart-wheel",
+      "cleanResource": "ExpandedRoomMotion/Tiles/garden-cart-wheel-under",
+      "rect": {
+        "x": 0.7358133669609079,
+        "y": 0.6068548387096774,
+        "w": 0.13240857503152584,
+        "h": 0.2560483870967742
+      }
+    },
+    {
+      "id": "cabin-door-handle",
+      "roomId": "room-27",
+      "originalResource": "ExpandedRoomMotion/Tiles/cabin-door-handle",
+      "cleanResource": "ExpandedRoomMotion/Tiles/cabin-door-handle-under",
+      "rect": {
+        "x": 0.5343415248897291,
+        "y": 0.4127144298688194,
+        "w": 0.04221802142407057,
+        "h": 0.07669021190716448
+      }
+    },
+    {
+      "id": "thermos-cap",
+      "roomId": "room-27",
+      "originalResource": "ExpandedRoomMotion/Tiles/thermos-cap",
+      "cleanResource": null,
+      "rect": {
+        "x": 0.3673597983616887,
+        "y": 0.4167507568113017,
+        "w": 0.04914933837429111,
+        "h": 0.06458123107971746
+      }
+    },
+    {
+      "id": "shipyard-hook",
+      "roomId": "room-28",
+      "originalResource": "ExpandedRoomMotion/Tiles/shipyard-hook",
+      "cleanResource": "ExpandedRoomMotion/Tiles/shipyard-hook-under",
+      "rect": {
+        "x": 0.6845600442722745,
+        "y": 0.08735632183908046,
+        "w": 0.0630879911455451,
+        "h": 0.13333333333333333
+      }
+    },
+    {
+      "id": "shipyard-rope",
+      "roomId": "room-28",
+      "originalResource": "ExpandedRoomMotion/Tiles/shipyard-rope",
+      "cleanResource": "ExpandedRoomMotion/Tiles/shipyard-rope-under",
+      "rect": {
+        "x": 0.030437188710570006,
+        "y": 0.07241379310344828,
+        "w": 0.0752628666297731,
+        "h": 0.35517241379310344
+      }
+    },
+    {
+      "id": "tool-drawer-handle",
+      "roomId": "room-28",
+      "originalResource": "ExpandedRoomMotion/Tiles/tool-drawer-handle",
+      "cleanResource": "ExpandedRoomMotion/Tiles/tool-drawer-handle-under",
+      "rect": {
+        "x": 0.7675705589374654,
+        "y": 0.7689655172413793,
+        "w": 0.06087437742114001,
+        "h": 0.07011494252873564
+      }
+    },
+    {
+      "id": "cable-pulley",
+      "roomId": "room-29",
+      "originalResource": "ExpandedRoomMotion/Tiles/cable-pulley",
+      "cleanResource": "ExpandedRoomMotion/Tiles/cable-pulley-under",
+      "rect": {
+        "x": 0.536504424778761,
+        "y": 0.0,
+        "w": 0.08130530973451328,
+        "h": 0.10919540229885058
+      }
+    },
+    {
+      "id": "laundry-valve",
+      "roomId": "room-30",
+      "originalResource": "ExpandedRoomMotion/Tiles/laundry-valve",
+      "cleanResource": "ExpandedRoomMotion/Tiles/laundry-valve-under",
+      "rect": {
+        "x": 0.017743979721166033,
+        "y": 0.31293881644934807,
+        "w": 0.08491761723700887,
+        "h": 0.1534603811434303
+      }
+    },
+    {
+      "id": "laundry-gauge",
+      "roomId": "room-30",
+      "originalResource": "ExpandedRoomMotion/Tiles/laundry-gauge",
+      "cleanResource": "ExpandedRoomMotion/Tiles/laundry-gauge-under",
+      "rect": {
+        "x": 0.311787072243346,
+        "y": 0.18756268806419257,
+        "w": 0.04182509505703422,
+        "h": 0.06619859578736209
+      }
+    },
+    {
+      "id": "cart-towel",
+      "roomId": "room-31",
+      "originalResource": "ExpandedRoomMotion/Tiles/cart-towel",
+      "cleanResource": "ExpandedRoomMotion/Tiles/cart-towel-under",
+      "rect": {
+        "x": 0.541191381495564,
+        "y": 0.5040160642570282,
+        "w": 0.059569074778200254,
+        "h": 0.14457831325301204
+      }
+    },
+    {
+      "id": "records-ivy",
+      "roomId": "room-32",
+      "originalResource": "ExpandedRoomMotion/Tiles/records-ivy",
+      "cleanResource": "ExpandedRoomMotion/Tiles/records-ivy-under",
+      "rect": {
+        "x": 0.021532615579480684,
+        "y": 0.21485943775100402,
+        "w": 0.07916402786573781,
+        "h": 0.17269076305220885
+      }
+    },
+    {
+      "id": "records-handle",
+      "roomId": "room-32",
+      "originalResource": "ExpandedRoomMotion/Tiles/records-handle",
+      "cleanResource": "ExpandedRoomMotion/Tiles/records-handle-under",
+      "rect": {
+        "x": 0.1304623179227359,
+        "y": 0.22289156626506024,
+        "w": 0.06586447118429385,
+        "h": 0.06526104417670683
+      }
+    },
+    {
+      "id": "hanging-cloth",
+      "roomId": "room-33",
+      "originalResource": "ExpandedRoomMotion/Tiles/hanging-cloth",
+      "cleanResource": "ExpandedRoomMotion/Tiles/hanging-cloth-under",
+      "rect": {
+        "x": 0.6225895316804407,
+        "y": 0.0,
+        "w": 0.07272727272727272,
+        "h": 0.16032295271049596
+      }
+    },
+    {
+      "id": "vault-wheel",
+      "roomId": "room-34",
+      "originalResource": "ExpandedRoomMotion/Tiles/vault-wheel",
+      "cleanResource": "ExpandedRoomMotion/Tiles/vault-wheel-under",
+      "rect": {
+        "x": 0.7123966942148761,
+        "y": 0.2364475201845444,
+        "w": 0.12286501377410468,
+        "h": 0.2364475201845444
+      }
+    },
+    {
+      "id": "desk-box-latch",
+      "roomId": "room-34",
+      "originalResource": "ExpandedRoomMotion/Tiles/desk-box-latch",
+      "cleanResource": "ExpandedRoomMotion/Tiles/desk-box-latch-under",
+      "rect": {
+        "x": 0.3674931129476584,
+        "y": 0.46482122260668973,
+        "w": 0.03526170798898071,
+        "h": 0.07381776239907728
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "deskBooks": {
+    "bounds": [
+      357,
+      472,
+      512,
+      544
+    ],
+    "paths": 241,
+    "bytes": 281381
+  },
+  "sillBooks": {
+    "bounds": [
+      1073,
+      402,
+      1176,
+      442
+    ],
+    "paths": 139,
+    "bytes": 216624
+  },
+  "teacup": {
+    "bounds": [
+      784,
+      444,
+      852,
+      495
+    ],
+    "paths": 148,
+    "bytes": 247409
+  },
+  "pencils": {
+    "bounds": [
+      687,
+      408,
+      752,
+      453
+    ],
+    "paths": 107,
+    "bytes": 134719
+  },
+  "ivy": {
+    "bounds": [
+      24,
+      0,
+      326,
+      402
+    ],
+    "paths": 1731,
+    "bytes": 842080
+  },
+  "windowLeaves": {
+    "bounds": [
+      952,
+      311,
+      1076,
+      402
+    ],
+    "paths": 357,
+    "bytes": 309079
+  },
+  "windowPot": {
+    "bounds": [
+      978,
+      390,
+      1049,
+      441
+    ],
+    "paths": 152,
+    "bytes": 224718
+  },
+  "floorLeaves": {
+    "bounds": [
+      0,
+      543,
+      181,
+      757
+    ],
+    "paths": 688,
+    "bytes": 481960
+  },
+  "floorPot": {
+    "bounds": [
+      0,
+      725,
+      101,
+      830
+    ],
+    "paths": 171,
+    "bytes": 178140
+  },
+  "landscapeFrame": {
+    "bounds": [
+      671,
+      145,
+      794,
+      292
+    ],
+    "paths": 167,
+    "bytes": 189132
+  },
+  "portraitFrame": {
+    "bounds": [
+      692,
+      300,
+      767,
+      379
+    ],
+    "paths": 88,
+    "bytes": 105420
+  },
+  "clueNote": {
+    "bounds": [
+      587,
+      496,
+      756,
+      539
+    ],
+    "paths": 137,
+    "bytes": 212541
+  },
+  "clueCloth": {
+    "bounds": [
+      610,
+      775,
+      741,
+      830
+    ],
+    "paths": 147,
+    "bytes": 280420
+  },
+  "clueFootprint": {
+    "bounds": [
+      1370,
+      751,
+      1464,
+      831
+    ],
+    "paths": 110,
+    "bytes": 206015
+  }
+}

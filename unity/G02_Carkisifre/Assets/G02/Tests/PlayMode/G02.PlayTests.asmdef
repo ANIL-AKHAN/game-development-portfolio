@@ -1,0 +1,5 @@
+{
+  "name": "G02.PlayTests",
+  "references": ["G02.Core", "G02.Runtime", "Unity.ugui"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

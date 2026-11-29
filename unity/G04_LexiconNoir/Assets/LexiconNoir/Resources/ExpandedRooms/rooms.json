@@ -1,0 +1,905 @@
+{
+  "schemaVersion": 1,
+  "rooms": [
+    {
+      "id": "room-05",
+      "caseId": "LN-06-A",
+      "name": "Gar peronu",
+      "resource": "ExpandedRooms/room-05",
+      "width": 1536,
+      "height": 1179.64,
+      "evidenceAnchors": [
+        {
+          "x": 445.44,
+          "y": 778.56
+        },
+        {
+          "x": 1029.12,
+          "y": 648.8
+        },
+        {
+          "x": 768.0,
+          "y": 1038.08
+        }
+      ],
+      "sourceSheet": "01-ulasim.png",
+      "sourceCrop": [
+        3,
+        45,
+        554,
+        468
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-05.png"
+    },
+    {
+      "id": "room-06",
+      "caseId": "LN-07-A",
+      "name": "Vapur iskelesi",
+      "resource": "ExpandedRooms/room-06",
+      "width": 1536,
+      "height": 1179.64,
+      "evidenceAnchors": [
+        {
+          "x": 276.48,
+          "y": 637.01
+        },
+        {
+          "x": 983.04,
+          "y": 849.34
+        },
+        {
+          "x": 721.92,
+          "y": 1026.29
+        }
+      ],
+      "sourceSheet": "01-ulasim.png",
+      "sourceCrop": [
+        560,
+        45,
+        1111,
+        468
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-06.png"
+    },
+    {
+      "id": "room-07",
+      "caseId": "LN-08-A",
+      "name": "Tramvay deposu",
+      "resource": "ExpandedRooms/room-07",
+      "width": 1536,
+      "height": 1176.92,
+      "evidenceAnchors": [
+        {
+          "x": 1274.88,
+          "y": 717.92
+        },
+        {
+          "x": 783.36,
+          "y": 988.61
+        },
+        {
+          "x": 384.0,
+          "y": 1035.69
+        }
+      ],
+      "sourceSheet": "01-ulasim.png",
+      "sourceCrop": [
+        1117,
+        45,
+        1669,
+        468
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-07.png"
+    },
+    {
+      "id": "room-08",
+      "caseId": "LN-09-A",
+      "name": "Havalimanı bagaj salonu",
+      "resource": "ExpandedRooms/room-08",
+      "width": 1536,
+      "height": 780.22,
+      "evidenceAnchors": [
+        {
+          "x": 737.28,
+          "y": 460.33
+        },
+        {
+          "x": 1105.92,
+          "y": 514.95
+        },
+        {
+          "x": 399.36,
+          "y": 678.79
+        }
+      ],
+      "sourceSheet": "01-ulasim.png",
+      "sourceCrop": [
+        3,
+        516,
+        833,
+        938
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-08.png"
+    },
+    {
+      "id": "room-09",
+      "caseId": "LN-10-A",
+      "name": "Taksi durağı",
+      "resource": "ExpandedRooms/room-09",
+      "width": 1536,
+      "height": 780.22,
+      "evidenceAnchors": [
+        {
+          "x": 1167.36,
+          "y": 413.52
+        },
+        {
+          "x": 1013.76,
+          "y": 592.97
+        },
+        {
+          "x": 691.2,
+          "y": 686.59
+        }
+      ],
+      "sourceSheet": "01-ulasim.png",
+      "sourceCrop": [
+        839,
+        516,
+        1669,
+        938
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-09.png"
+    },
+    {
+      "id": "room-10",
+      "caseId": "LN-11-A",
+      "name": "Saatçi atölyesi",
+      "resource": "ExpandedRooms/room-10",
+      "width": 1536,
+      "height": 1079.1,
+      "evidenceAnchors": [
+        {
+          "x": 583.68,
+          "y": 723.0
+        },
+        {
+          "x": 1121.28,
+          "y": 723.0
+        },
+        {
+          "x": 445.44,
+          "y": 345.31
+        }
+      ],
+      "sourceSheet": "02-atolyeler.png",
+      "sourceCrop": [
+        3,
+        45,
+        554,
+        432
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-10.png"
+    },
+    {
+      "id": "room-11",
+      "caseId": "LN-12-A",
+      "name": "Terzi atölyesi",
+      "resource": "ExpandedRooms/room-11",
+      "width": 1536,
+      "height": 1079.1,
+      "evidenceAnchors": [
+        {
+          "x": 1059.84,
+          "y": 755.37
+        },
+        {
+          "x": 445.44,
+          "y": 679.83
+        },
+        {
+          "x": 1320.96,
+          "y": 938.82
+        }
+      ],
+      "sourceSheet": "02-atolyeler.png",
+      "sourceCrop": [
+        560,
+        45,
+        1111,
+        432
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-11.png"
+    },
+    {
+      "id": "room-12",
+      "caseId": "LN-13-A",
+      "name": "Matbaa",
+      "resource": "ExpandedRooms/room-12",
+      "width": 1536,
+      "height": 1076.64,
+      "evidenceAnchors": [
+        {
+          "x": 384.0,
+          "y": 818.25
+        },
+        {
+          "x": 1029.12,
+          "y": 602.92
+        },
+        {
+          "x": 1259.52,
+          "y": 925.91
+        }
+      ],
+      "sourceSheet": "02-atolyeler.png",
+      "sourceCrop": [
+        1117,
+        45,
+        1669,
+        432
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-12.png"
+    },
+    {
+      "id": "room-13",
+      "caseId": "LN-14-A",
+      "name": "Seramik atölyesi",
+      "resource": "ExpandedRooms/room-13",
+      "width": 1536,
+      "height": 848.08,
+      "evidenceAnchors": [
+        {
+          "x": 952.32,
+          "y": 474.92
+        },
+        {
+          "x": 368.64,
+          "y": 347.71
+        },
+        {
+          "x": 1121.28,
+          "y": 636.06
+        }
+      ],
+      "sourceSheet": "02-atolyeler.png",
+      "sourceCrop": [
+        3,
+        480,
+        833,
+        938
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-13.png"
+    },
+    {
+      "id": "room-14",
+      "caseId": "LN-15-A",
+      "name": "Fotoğraf karanlık odası",
+      "resource": "ExpandedRooms/room-14",
+      "width": 1536,
+      "height": 848.08,
+      "evidenceAnchors": [
+        {
+          "x": 660.48,
+          "y": 534.29
+        },
+        {
+          "x": 1136.64,
+          "y": 559.73
+        },
+        {
+          "x": 291.84,
+          "y": 356.19
+        }
+      ],
+      "sourceSheet": "02-atolyeler.png",
+      "sourceCrop": [
+        839,
+        480,
+        1669,
+        938
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-14.png"
+    },
+    {
+      "id": "room-15",
+      "caseId": "LN-16-A",
+      "name": "Antikacı",
+      "resource": "ExpandedRooms/room-15",
+      "width": 1536,
+      "height": 1139.34,
+      "evidenceAnchors": [
+        {
+          "x": 337.92,
+          "y": 717.78
+        },
+        {
+          "x": 1228.8,
+          "y": 774.75
+        },
+        {
+          "x": 783.36,
+          "y": 991.23
+        }
+      ],
+      "sourceSheet": "03-dukkanlar.png",
+      "sourceCrop": [
+        3,
+        45,
+        554,
+        454
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-15.png"
+    },
+    {
+      "id": "room-16",
+      "caseId": "LN-17-A",
+      "name": "Pastane mutfağı",
+      "resource": "ExpandedRooms/room-16",
+      "width": 1536,
+      "height": 1139.34,
+      "evidenceAnchors": [
+        {
+          "x": 660.48,
+          "y": 603.85
+        },
+        {
+          "x": 1090.56,
+          "y": 672.21
+        },
+        {
+          "x": 261.12,
+          "y": 922.87
+        }
+      ],
+      "sourceSheet": "03-dukkanlar.png",
+      "sourceCrop": [
+        560,
+        45,
+        1111,
+        454
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-16.png"
+    },
+    {
+      "id": "room-17",
+      "caseId": "LN-18-A",
+      "name": "Çiçekçi",
+      "resource": "ExpandedRooms/room-17",
+      "width": 1536,
+      "height": 1137.5,
+      "evidenceAnchors": [
+        {
+          "x": 1213.44,
+          "y": 750.75
+        },
+        {
+          "x": 1029.12,
+          "y": 966.88
+        },
+        {
+          "x": 460.8,
+          "y": 1001.0
+        }
+      ],
+      "sourceSheet": "03-dukkanlar.png",
+      "sourceCrop": [
+        1117,
+        45,
+        1669,
+        454
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-17.png"
+    },
+    {
+      "id": "room-18",
+      "caseId": "LN-19-A",
+      "name": "Sahaf",
+      "resource": "ExpandedRooms/room-18",
+      "width": 1536,
+      "height": 803.9,
+      "evidenceAnchors": [
+        {
+          "x": 1090.56,
+          "y": 514.5
+        },
+        {
+          "x": 368.64,
+          "y": 578.81
+        },
+        {
+          "x": 890.88,
+          "y": 715.47
+        }
+      ],
+      "sourceSheet": "03-dukkanlar.png",
+      "sourceCrop": [
+        3,
+        502,
+        833,
+        938
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-18.png"
+    },
+    {
+      "id": "room-19",
+      "caseId": "LN-20-A",
+      "name": "Balık hali",
+      "resource": "ExpandedRooms/room-19",
+      "width": 1536,
+      "height": 805.25,
+      "evidenceAnchors": [
+        {
+          "x": 245.76,
+          "y": 418.73
+        },
+        {
+          "x": 1167.36,
+          "y": 539.52
+        },
+        {
+          "x": 875.52,
+          "y": 676.41
+        }
+      ],
+      "sourceSheet": "03-dukkanlar.png",
+      "sourceCrop": [
+        839,
+        502,
+        1669,
+        938
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-19.png"
+    },
+    {
+      "id": "room-20",
+      "caseId": "LN-21-A",
+      "name": "Müze restorasyon odası",
+      "resource": "ExpandedRooms/room-20",
+      "width": 1536,
+      "height": 1179.64,
+      "evidenceAnchors": [
+        {
+          "x": 476.16,
+          "y": 766.77
+        },
+        {
+          "x": 1090.56,
+          "y": 825.75
+        },
+        {
+          "x": 1213.44,
+          "y": 1038.08
+        }
+      ],
+      "sourceSheet": "04-kultur-kurum.png",
+      "sourceCrop": [
+        3,
+        45,
+        554,
+        468
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-20.png"
+    },
+    {
+      "id": "room-21",
+      "caseId": "LN-22-A",
+      "name": "Radyo stüdyosu",
+      "resource": "ExpandedRooms/room-21",
+      "width": 1536,
+      "height": 1179.64,
+      "evidenceAnchors": [
+        {
+          "x": 875.52,
+          "y": 672.39
+        },
+        {
+          "x": 1367.04,
+          "y": 790.36
+        },
+        {
+          "x": 353.28,
+          "y": 1026.29
+        }
+      ],
+      "sourceSheet": "04-kultur-kurum.png",
+      "sourceCrop": [
+        560,
+        45,
+        1111,
+        468
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-21.png"
+    },
+    {
+      "id": "room-22",
+      "caseId": "LN-23-A",
+      "name": "Konservatuvar prova odası",
+      "resource": "ExpandedRooms/room-22",
+      "width": 1536,
+      "height": 1176.92,
+      "evidenceAnchors": [
+        {
+          "x": 1213.44,
+          "y": 706.15
+        },
+        {
+          "x": 460.8,
+          "y": 812.07
+        },
+        {
+          "x": 721.92,
+          "y": 1023.92
+        }
+      ],
+      "sourceSheet": "04-kultur-kurum.png",
+      "sourceCrop": [
+        1117,
+        45,
+        1669,
+        468
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-22.png"
+    },
+    {
+      "id": "room-23",
+      "caseId": "LN-24-A",
+      "name": "Belediye arşivi",
+      "resource": "ExpandedRooms/room-23",
+      "width": 1536,
+      "height": 780.22,
+      "evidenceAnchors": [
+        {
+          "x": 967.68,
+          "y": 421.32
+        },
+        {
+          "x": 184.32,
+          "y": 491.54
+        },
+        {
+          "x": 460.8,
+          "y": 702.2
+        }
+      ],
+      "sourceSheet": "04-kultur-kurum.png",
+      "sourceCrop": [
+        3,
+        516,
+        833,
+        938
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-23.png"
+    },
+    {
+      "id": "room-24",
+      "caseId": "LN-25-A",
+      "name": "Gözlemevi",
+      "resource": "ExpandedRooms/room-24",
+      "width": 1536,
+      "height": 780.22,
+      "evidenceAnchors": [
+        {
+          "x": 353.28,
+          "y": 522.75
+        },
+        {
+          "x": 1213.44,
+          "y": 499.34
+        },
+        {
+          "x": 998.4,
+          "y": 670.99
+        }
+      ],
+      "sourceSheet": "04-kultur-kurum.png",
+      "sourceCrop": [
+        839,
+        516,
+        1669,
+        938
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-24.png"
+    },
+    {
+      "id": "room-25",
+      "caseId": "LN-26-A",
+      "name": "Deniz feneri",
+      "resource": "ExpandedRooms/room-25",
+      "width": 1536,
+      "height": 960.73,
+      "evidenceAnchors": [
+        {
+          "x": 1198.08,
+          "y": 595.65
+        },
+        {
+          "x": 1336.32,
+          "y": 422.72
+        },
+        {
+          "x": 599.04,
+          "y": 855.05
+        }
+      ],
+      "sourceSheet": "05-dis-mekan.png",
+      "sourceCrop": [
+        3,
+        45,
+        588,
+        411
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-25.png"
+    },
+    {
+      "id": "room-26",
+      "caseId": "LN-27-A",
+      "name": "Sera",
+      "resource": "ExpandedRooms/room-26",
+      "width": 1536,
+      "height": 960.73,
+      "evidenceAnchors": [
+        {
+          "x": 384.0,
+          "y": 489.97
+        },
+        {
+          "x": 1105.92,
+          "y": 624.47
+        },
+        {
+          "x": 721.92,
+          "y": 835.84
+        }
+      ],
+      "sourceSheet": "05-dis-mekan.png",
+      "sourceCrop": [
+        594,
+        45,
+        1179,
+        411
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-26.png"
+    },
+    {
+      "id": "room-27",
+      "caseId": "LN-28-A",
+      "name": "Park bekçi kulübesi",
+      "resource": "ExpandedRooms/room-27",
+      "width": 1536,
+      "height": 959.15,
+      "evidenceAnchors": [
+        {
+          "x": 660.48,
+          "y": 498.76
+        },
+        {
+          "x": 1167.36,
+          "y": 594.67
+        },
+        {
+          "x": 967.68,
+          "y": 844.05
+        }
+      ],
+      "sourceSheet": "05-dis-mekan.png",
+      "sourceCrop": [
+        1185,
+        45,
+        1771,
+        411
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-27.png"
+    },
+    {
+      "id": "room-28",
+      "caseId": "LN-29-A",
+      "name": "Tersane",
+      "resource": "ExpandedRooms/room-28",
+      "width": 1536,
+      "height": 739.52,
+      "evidenceAnchors": [
+        {
+          "x": 368.64,
+          "y": 539.85
+        },
+        {
+          "x": 1121.28,
+          "y": 539.85
+        },
+        {
+          "x": 814.08,
+          "y": 658.17
+        }
+      ],
+      "sourceSheet": "05-dis-mekan.png",
+      "sourceCrop": [
+        3,
+        459,
+        884,
+        884
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-28.png"
+    },
+    {
+      "id": "room-29",
+      "caseId": "LN-30-A",
+      "name": "Dağ istasyonu",
+      "resource": "ExpandedRooms/room-29",
+      "width": 1536,
+      "height": 739.12,
+      "evidenceAnchors": [
+        {
+          "x": 368.64,
+          "y": 406.52
+        },
+        {
+          "x": 829.44,
+          "y": 502.6
+        },
+        {
+          "x": 1121.28,
+          "y": 643.03
+        }
+      ],
+      "sourceSheet": "05-dis-mekan.png",
+      "sourceCrop": [
+        890,
+        459,
+        1771,
+        884
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-29.png"
+    },
+    {
+      "id": "room-30",
+      "caseId": "LN-31-A",
+      "name": "Otel çamaşırhanesi",
+      "resource": "ExpandedRooms/room-30",
+      "width": 1536,
+      "height": 970.46,
+      "evidenceAnchors": [
+        {
+          "x": 768.0,
+          "y": 524.05
+        },
+        {
+          "x": 1228.8,
+          "y": 514.34
+        },
+        {
+          "x": 368.64,
+          "y": 824.89
+        }
+      ],
+      "sourceSheet": "06-arka-alanlar.png",
+      "sourceCrop": [
+        3,
+        45,
+        588,
+        415
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-30.png"
+    },
+    {
+      "id": "room-31",
+      "caseId": "LN-32-A",
+      "name": "Otel servis koridoru",
+      "resource": "ExpandedRooms/room-31",
+      "width": 1536,
+      "height": 969.49,
+      "evidenceAnchors": [
+        {
+          "x": 752.64,
+          "y": 630.17
+        },
+        {
+          "x": 1305.6,
+          "y": 572.0
+        },
+        {
+          "x": 1013.76,
+          "y": 853.15
+        }
+      ],
+      "sourceSheet": "06-arka-alanlar.png",
+      "sourceCrop": [
+        594,
+        45,
+        1179,
+        415
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-31.png"
+    },
+    {
+      "id": "room-32",
+      "caseId": "LN-33-A",
+      "name": "Hastane kayıt odası",
+      "resource": "ExpandedRooms/room-32",
+      "width": 1536,
+      "height": 968.88,
+      "evidenceAnchors": [
+        {
+          "x": 1044.48,
+          "y": 600.71
+        },
+        {
+          "x": 506.88,
+          "y": 707.28
+        },
+        {
+          "x": 1244.16,
+          "y": 842.93
+        }
+      ],
+      "sourceSheet": "06-arka-alanlar.png",
+      "sourceCrop": [
+        1185,
+        45,
+        1771,
+        415
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-32.png"
+    },
+    {
+      "id": "room-33",
+      "caseId": "LN-34-A",
+      "name": "Apartman avlusu",
+      "resource": "ExpandedRooms/room-33",
+      "width": 1536,
+      "height": 733.73,
+      "evidenceAnchors": [
+        {
+          "x": 368.64,
+          "y": 506.27
+        },
+        {
+          "x": 1213.44,
+          "y": 542.96
+        },
+        {
+          "x": 844.8,
+          "y": 638.35
+        }
+      ],
+      "sourceSheet": "06-arka-alanlar.png",
+      "sourceCrop": [
+        3,
+        463,
+        884,
+        884
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-33.png"
+    },
+    {
+      "id": "room-34",
+      "caseId": "LN-35-A",
+      "name": "Eski banka kasası",
+      "resource": "ExpandedRooms/room-34",
+      "width": 1536,
+      "height": 733.73,
+      "evidenceAnchors": [
+        {
+          "x": 552.96,
+          "y": 469.59
+        },
+        {
+          "x": 952.32,
+          "y": 484.26
+        },
+        {
+          "x": 1167.36,
+          "y": 638.35
+        }
+      ],
+      "sourceSheet": "06-arka-alanlar.png",
+      "sourceCrop": [
+        890,
+        463,
+        1771,
+        884
+      ],
+      "master": "ArtSources/ExpandedRoomsHD/room-34.png"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "G02.EditTests",
+  "references": ["G02.Core", "G02.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

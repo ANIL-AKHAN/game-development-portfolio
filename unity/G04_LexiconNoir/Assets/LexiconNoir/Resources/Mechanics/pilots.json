@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "pilots": [
+    {
+      "id": "M01",
+      "caseId": "LN-04-A",
+      "kind": 1,
+      "title": "Kırık Akrep · olay ilişkileri",
+      "instruction": "Kaynağı incele; önce ve sonra kartlarını bağla. İki bağımsız ilişkiyi tek bir zaman sırasına zorlama.",
+      "supplement": "Teslim kaydı, ustanın iddia edilen ölüm saatinden sonra yaşadığını doğrular. Tezgâh tozu ise ana saatin olaydan sonra açıldığını gösterir. Kesin ölüm dakikası bu kayıtlarda yoktur.",
+      "suspectId": "",
+      "requiredEvidenceIds": [
+        "LN-04-A-E1",
+        "LN-04-A-E2",
+        "LN-04-A-E3"
+      ],
+      "reasonEvidenceIds": [
+        "LN-04-A-E2",
+        "LN-04-A-E3"
+      ],
+      "requiredNoteKeys": [],
+      "routeIds": [],
+      "values": [],
+      "items": [
+        {
+          "id": "claim",
+          "label": "İddia edilen ölüm saati",
+          "evidenceId": "LN-04-A-E3",
+          "text": ""
+        },
+        {
+          "id": "alive",
+          "label": "Usta hayatta",
+          "evidenceId": "LN-04-A-E3",
+          "text": ""
+        },
+        {
+          "id": "death",
+          "label": "Olay / ölüm",
+          "evidenceId": "LN-04-A-E2",
+          "text": ""
+        },
+        {
+          "id": "opened",
+          "label": "Saat açıldı",
+          "evidenceId": "LN-04-A-E2",
+          "text": ""
+        }
+      ],
+      "correctLinks": [
+        {
+          "from": "claim",
+          "to": "alive"
+        },
+        {
+          "from": "death",
+          "to": "opened"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "caseId": "LN-06-A",
+      "kind": 2,
+      "title": "Son Vagonun Valizi · etiket kesiti",
+      "instruction": "Etiketin yönünü düzelt, referans kenarlarını hizala; ancak sonra delik uyuşmazlığını işaretle.",
+      "supplement": "Yakın incelemede iki etiket aynı dış referans çerçevesine yerleştirildi. Çizimde delik merkezleri çerçevenin %20 ve %45 konumundadır. Bu kesit önceki etiket ile yeni etiketin aynı kimliği doğrulamadığını gösterir.",
+      "suspectId": "",
+      "requiredEvidenceIds": [
+        "LN-06-A-E1",
+        "LN-06-A-E2",
+        "LN-06-A-E3"
+      ],
+      "reasonEvidenceIds": [
+        "LN-06-A-E2",
+        "LN-06-A-E3"
+      ],
+      "requiredNoteKeys": [],
+      "routeIds": [],
+      "values": [
+        20,
+        45
+      ],
+      "items": [
+        {
+          "id": "scene-tag",
+          "label": "Valiz etiketi",
+          "evidenceId": "LN-06-A-E2",
+          "text": "Olay yerindeki yeni etiket."
+        },
+        {
+          "id": "archive-tag",
+          "label": "Eski kayıt etiketi",
+          "evidenceId": "LN-06-A-E2",
+          "text": "Emanet defterindeki etiketin referans kesiti."
+        },
+        {
+          "id": "paint",
+          "label": "Yeşil boya izi",
+          "evidenceId": "LN-06-A-E1",
+          "text": ""
+        },
+        {
+          "id": "control",
+          "label": "Tren kontrol fişi",
+          "evidenceId": "LN-06-A-E3",
+          "text": ""
+        }
+      ],
+      "correctLinks": []
+    },
+    {
+      "id": "M03",
+      "caseId": "LN-40-A",
+      "kind": 3,
+      "title": "Kapalı Servis · iç yol",
+      "instruction": "Kayıtlarla desteklenen geçiş noktalarını sırayla seç; dış girişi bu rotaya katma.",
+      "supplement": "Bakım çizelgesinin bağlantı notu: servis katındaki durak iç servis koridoruna açılır; kapalı servis dolabına bu koridordan ulaşılır. Mont kaydı iç yolu destekler. Bu şema mesafe veya geçiş süresi vermez.",
+      "suspectId": "",
+      "requiredEvidenceIds": [
+        "LN-40-A-E1",
+        "LN-40-A-E2",
+        "LN-40-A-E3"
+      ],
+      "reasonEvidenceIds": [
+        "LN-40-A-E2",
+        "LN-40-A-E3"
+      ],
+      "requiredNoteKeys": [],
+      "routeIds": [
+        "service",
+        "corridor",
+        "cabinet"
+      ],
+      "values": [],
+      "items": [
+        {
+          "id": "service",
+          "label": "Servis katı",
+          "evidenceId": "LN-40-A-E3",
+          "text": ""
+        },
+        {
+          "id": "corridor",
+          "label": "İç koridor",
+          "evidenceId": "LN-40-A-E2",
+          "text": ""
+        },
+        {
+          "id": "cabinet",
+          "label": "Servis dolabı",
+          "evidenceId": "LN-40-A-E1",
+          "text": ""
+        },
+        {
+          "id": "outside",
+          "label": "Dış giriş",
+          "evidenceId": "LN-40-A-E2",
+          "text": ""
+        }
+      ],
+      "correctLinks": [
+        {
+          "from": "service",
+          "to": "corridor"
+        },
+        {
+          "from": "corridor",
+          "to": "cabinet"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "caseId": "LN-46-B",
+      "kind": 4,
+      "title": "Mavi Zarf · belge parçaları",
+      "instruction": "Belgedeki değişen proje alanını işaretle; o bölümü ait olduğu oturum kaydına bağla.",
+      "supplement": "Ayrıntı dökümü: PROJE A / Yanıt 03 bütçe konulu parça; PROJE B / Yanıt 07 bütçe kararından önceki eğitim oturumundan alınmış parçadır. Başlık ve yanıt numaraları birlikte incelenir; tek sayfada bulunmaları tek yazışma olduklarını göstermez.",
+      "suspectId": "",
+      "requiredEvidenceIds": [
+        "LN-46-B-E1",
+        "LN-46-B-E2",
+        "LN-46-B-E3"
+      ],
+      "reasonEvidenceIds": [
+        "LN-46-B-E2",
+        "LN-46-B-E3"
+      ],
+      "requiredNoteKeys": [],
+      "routeIds": [],
+      "values": [],
+      "items": [
+        {
+          "id": "project-a",
+          "label": "PROJE A · Yanıt 03",
+          "evidenceId": "LN-46-B-E2",
+          "text": "Bütçe konulu bölüm."
+        },
+        {
+          "id": "project-b",
+          "label": "PROJE B · Yanıt 07",
+          "evidenceId": "LN-46-B-E2",
+          "text": "Başlığı ve yanıt numarası farklı bölüm."
+        },
+        {
+          "id": "training",
+          "label": "Bütçe öncesi eğitim",
+          "evidenceId": "LN-46-B-E3",
+          "text": "Takvimde karar öncesindeki oturum."
+        },
+        {
+          "id": "budget",
+          "label": "Bütçe kararı",
+          "evidenceId": "LN-46-B-E3",
+          "text": "Eğitim oturumundan sonraki karar."
+        }
+      ],
+      "correctLinks": [
+        {
+          "from": "project-b",
+          "to": "training"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "caseId": "LN-09-A",
+      "kind": 5,
+      "title": "Boş Dönen Bant · tartım farkı",
+      "instruction": "Çıkış ve teslim tartımının farkını kilogram olarak gir; farkın ilişkilendirileceği kayıt kartını seç.",
+      "supplement": "Tartım etiketlerinin ayrıntı dökümü: çıkış 25 kg, salon teslimi 23 kg. İki ölçümün net farkı 2 kg’dır. Bu sayı çıkarılan tüplerin tek başına ağırlığı değildir; dolgu ve kalan içeriğin toplam ölçümleridir.",
+      "suspectId": "",
+      "requiredEvidenceIds": [
+        "LN-09-A-E1",
+        "LN-09-A-E2",
+        "LN-09-A-E3"
+      ],
+      "reasonEvidenceIds": [
+        "LN-09-A-E2",
+        "LN-09-A-E3"
+      ],
+      "requiredNoteKeys": [],
+      "routeIds": [],
+      "values": [
+        25,
+        23
+      ],
+      "items": [
+        {
+          "id": "departure",
+          "label": "Çıkış: 25 kg",
+          "evidenceId": "LN-09-A-E2",
+          "text": ""
+        },
+        {
+          "id": "arrival",
+          "label": "Teslim: 23 kg",
+          "evidenceId": "LN-09-A-E2",
+          "text": ""
+        },
+        {
+          "id": "difference",
+          "label": "Net tartım farkı",
+          "evidenceId": "LN-09-A-E2",
+          "text": "Çıkış ile teslim ölçümlerinin farkı."
+        },
+        {
+          "id": "service",
+          "label": "Servis duruşu",
+          "evidenceId": "LN-09-A-E3",
+          "text": "Çanta kısa servis duruşunda bant üzerinde kalmış."
+        },
+        {
+          "id": "surface",
+          "label": "Kılıf yüzeyi",
+          "evidenceId": "LN-09-A-E1",
+          "text": "Servis bölümünün siyah kauçuk tozu."
+        }
+      ],
+      "correctLinks": [
+        {
+          "from": "difference",
+          "to": "service"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "caseId": "LN-46-A",
+      "kind": 6,
+      "title": "Üst Kattaki Ses · ifade ve kayıt",
+      "instruction": "İfadeyi dinle; canlı tartışma cümlesini seç ve onu sınayan iki kaydı bağla.",
+      "supplement": "Ses kaydında yeni vantilatörün gürültüsü yoktur. Sayaç kaydı, cihazın tartışma sanılan sesten önce kapandığını gösterir. Bu karşılaştırma canlı tartışma iddiasını sınar; suç itirafı değildir.",
+      "suspectId": "LN-46-A-S4",
+      "requiredEvidenceIds": [
+        "LN-46-A-E1",
+        "LN-46-A-E2",
+        "LN-46-A-E3"
+      ],
+      "reasonEvidenceIds": [
+        "LN-46-A-E2",
+        "LN-46-A-E3"
+      ],
+      "requiredNoteKeys": [
+        "LN-46-A-S4|time"
+      ],
+      "routeIds": [],
+      "values": [],
+      "items": [
+        {
+          "id": "claim-live",
+          "label": "Üst kattaki tartışma o anda canlı olarak yaşandı.",
+          "evidenceId": "LN-46-A-E3",
+          "text": "Işıl Aydın’ın kayıtlara göre sınanacak cümlesi."
+        },
+        {
+          "id": "claim-role",
+          "label": "Pansiyon deftercisi olarak görev yapıyordum.",
+          "evidenceId": "LN-46-A-E1",
+          "text": "Rol açıklaması canlılık iddiasıyla aynı şey değildir."
+        },
+        {
+          "id": "LN-46-A-E1",
+          "label": "Erişim izi",
+          "evidenceId": "LN-46-A-E1",
+          "text": "Heykel tabanında özel bakım odasının kızıl cilası var."
+        },
+        {
+          "id": "LN-46-A-E2",
+          "label": "Fiziksel karşılaştırma",
+          "evidenceId": "LN-46-A-E2",
+          "text": "Ses kaydında yeni takılan vantilatörün gürültüsü yok."
+        },
+        {
+          "id": "LN-46-A-E3",
+          "label": "Zaman doğrulaması",
+          "evidenceId": "LN-46-A-E3",
+          "text": "Sayaç kayıtları, ilgili odadaki cihazın tartışma sanılan sesten önce kapandığını gösteriyor."
+        }
+      ],
+      "correctLinks": [
+        {
+          "from": "claim-live",
+          "to": "LN-46-A-E2"
+        },
+        {
+          "from": "claim-live",
+          "to": "LN-46-A-E3"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "caseId": "LN-26-A",
+      "kind": 7,
+      "title": "Karanlık Üç Dakika · yeniden kurulum",
+      "instruction": "Kâğıt modelinde serbest ve kontağı engelleyen iki konumu ayrı ayrı çalıştır; sonra bulunan kayıtla karşılaştır.",
+      "supplement": "Yeniden kurulum modeli: şebeke kaynağı sabit var kabul edilir. Şerit serbestken kontak iletir ve model motoru döner; şerit kontak aralığına yerleştiğinde model motoru durur. Gerçek kayıt şebeke varken motorun durduğunu gösterir. Model bir açıklama sınamasıdır, gerçek aygıt çalıştırılmaz.",
+      "suspectId": "",
+      "requiredEvidenceIds": [
+        "LN-26-A-E1",
+        "LN-26-A-E2",
+        "LN-26-A-E3"
+      ],
+      "reasonEvidenceIds": [
+        "LN-26-A-E2",
+        "LN-26-A-E3"
+      ],
+      "requiredNoteKeys": [],
+      "routeIds": [],
+      "values": [],
+      "items": [
+        {
+          "id": "strip",
+          "label": "Yalıtkan şerit",
+          "evidenceId": "LN-26-A-E2",
+          "text": "Kıvrım rölenin kontak aralığına uyuyor."
+        },
+        {
+          "id": "free",
+          "label": "Serbest konum",
+          "evidenceId": "LN-26-A-E2",
+          "text": ""
+        },
+        {
+          "id": "contact",
+          "label": "Kontakta",
+          "evidenceId": "LN-26-A-E2",
+          "text": ""
+        },
+        {
+          "id": "record",
+          "label": "Şebeke VAR · Motor DURMUŞ",
+          "evidenceId": "LN-26-A-E3",
+          "text": ""
+        }
+      ],
+      "correctLinks": [
+        {
+          "from": "contact",
+          "to": "record"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "caseId": "LN-35-A",
+      "kind": 8,
+      "title": "İkinci Anahtar · kayıt kapsamı",
+      "instruction": "Her kişiyi iki ayrı kayıt kapsamıyla karşılaştır. Kayıtla eşleşen ve eşleşmeyen hücreleri işle; incelenmemiş hücre bırakma.",
+      "supplement": "İlk sütun ikinci anahtarın bakım/teslim işlem grubunu, ikinci sütun kilit günlüğündeki işlem ve yer/zaman koşulunu gösterir. Kaynak dökümlerinde adı geçenler ilgili sütunla eşleşir. Bu tablo fiziksel anahtarları kişilere dağıtmaz; iki anahtar iki fail demek değildir.",
+      "suspectId": "",
+      "requiredEvidenceIds": [
+        "LN-35-A-E1",
+        "LN-35-A-E2",
+        "LN-35-A-E3"
+      ],
+      "reasonEvidenceIds": [
+        "LN-35-A-E1",
+        "LN-35-A-E3"
+      ],
+      "requiredNoteKeys": [],
+      "routeIds": [],
+      "values": [],
+      "items": [
+        {
+          "id": "LN-35-A-S1",
+          "label": "Gaye Arıkan · Kasa memuru",
+          "evidenceId": "LN-35-A-E1",
+          "text": ""
+        },
+        {
+          "id": "LN-35-A-S2",
+          "label": "Gökçe Arıkan · İkinci anahtar sorumlusu",
+          "evidenceId": "LN-35-A-E1",
+          "text": ""
+        },
+        {
+          "id": "LN-35-A-S3",
+          "label": "Hakan Arıkan · Sayım denetçisi",
+          "evidenceId": "LN-35-A-E1",
+          "text": ""
+        },
+        {
+          "id": "LN-35-A-S4",
+          "label": "Hale Arıkan · Emanet kayıtçısı",
+          "evidenceId": "LN-35-A-E1",
+          "text": ""
+        },
+        {
+          "id": "LN-35-A-S5",
+          "label": "Işıl Arıkan · Gece güvenlikçisi",
+          "evidenceId": "LN-35-A-E1",
+          "text": ""
+        },
+        {
+          "id": "LN-35-A-S6",
+          "label": "İdil Arıkan · Şube temsilcisi",
+          "evidenceId": "LN-35-A-E1",
+          "text": ""
+        },
+        {
+          "id": "LN-35-A-E1",
+          "label": "İşlem grubu kaydı",
+          "evidenceId": "LN-35-A-E1",
+          "text": "Anahtar ucunda yalnız emanet çekmecesi bakımında kullanılan yeşil mum var."
+        },
+        {
+          "id": "LN-35-A-E3",
+          "label": "Kilit günlüğü koşulu",
+          "evidenceId": "LN-35-A-E3",
+          "text": "İki kilidin mekanik günlüğü değişimin son müşteri ziyaretinden sonraki sayımda olduğunu gösteriyor."
+        }
+      ],
+      "correctLinks": [
+        {
+          "from": "LN-35-A-S2",
+          "to": "LN-35-A-E1"
+        },
+        {
+          "from": "LN-35-A-S3",
+          "to": "LN-35-A-E1"
+        },
+        {
+          "from": "LN-35-A-S4",
+          "to": "LN-35-A-E1"
+        },
+        {
+          "from": "LN-35-A-S5",
+          "to": "LN-35-A-E1"
+        },
+        {
+          "from": "LN-35-A-S2",
+          "to": "LN-35-A-E3"
+        },
+        {
+          "from": "LN-35-A-S3",
+          "to": "LN-35-A-E3"
+        },
+        {
+          "from": "LN-35-A-S6",
+          "to": "LN-35-A-E3"
+        },
+        {
+          "from": "LN-35-A-S1",
+          "to": "LN-35-A-E3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "cases": [{
+    "caseId": "LN-05-A", "objectId": "LN-05-A-E2", "objectLabel": "Minyatür porselen gemi",
+    "features": [
+      {"id":"sail-no-mark","actionId":"inspect-sail","actionLabel":"Yelken yüzeyini incele","axis":"sailMark","value":"absent","text":"Katalog fotoğrafındaki yelken işareti bu eserde yok.","newObservation":false},
+      {"id":"base-two-grooves","actionId":"inspect-base","actionLabel":"Nesneyi çevir; kaideyi incele","axis":"grooves","value":"2","text":"Kaidenin altında iki ayrı oluk var.","newObservation":true}
+    ],
+    "references": [
+      {"id":"ref-A","label":"İşaretli, tek oluklu örnek","sailMark":true,"grooves":1},
+      {"id":"ref-B","label":"İşaretsiz, çift oluklu örnek","sailMark":false,"grooves":2},
+      {"id":"ref-C","label":"İşaretsiz, tek oluklu örnek","sailMark":false,"grooves":1}
+    ]
+  }]
+}

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Çarkışifre TV: Çarkıfelek Stüdyosu & Kelime Panosu</title>
+  
+  <!-- Typography Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../../shared/mobile_frame.css">
+  <link rel="stylesheet" href="deciphera.css">
+</head>
+<body>
+
+  <div class="carki-app">
+    <!-- 1. Top TV Header -->
+    <header class="tv-header">
+      <div class="tv-brand">
+        <span class="brand-wheel-spin">🎡</span>
+        <div class="brand-text-wrap">
+          <div class="brand-title">ÇARKIŞİFRE TV</div>
+          <div class="brand-mode-toggle">STÜDYO YARIŞMASI</div>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <button class="mode-pill-btn active" id="mode-toggle-btn" onclick="window.carkiApp.toggleGameMode()" title="Mod Değiştir">
+          <span>📺</span> TV ŞOVU
+        </button>
+        <button class="icon-btn" onclick="document.getElementById('categories-modal').classList.add('active')" title="Kategoriler & Arşiv">🏛️</button>
+        <button class="icon-btn" onclick="document.getElementById('help-modal').classList.add('active')" title="Nasıl Oynanır?">ℹ️</button>
+      </div>
+    </header>
+
+    <!-- 2. Three-Contestant TV Podium (3 Yarışmacı Sistemi) -->
+    <div class="podium-strip">
+      <!-- Player 0 (SEN) -->
+      <div class="podium-card p1 active-turn" id="podium-p0">
+        <div class="podium-header">
+          <span style="color: var(--podium-p1);">🔴 SEN</span>
+          <span class="podium-turn-indicator"></span>
+        </div>
+        <div class="podium-scores">
+          <span class="podium-round-score" id="podium-round-p0">0 ₺</span>
+          <span class="podium-total-bank" id="podium-bank-p0">Kasa: 0 ₺</span>
+        </div>
+      </div>
+
+      <!-- Player 1 (AHMET) -->
+      <div class="podium-card p2" id="podium-p1">
+        <div class="podium-header">
+          <span style="color: var(--podium-p2);">🔵 AHMET</span>
+          <span class="podium-turn-indicator"></span>
+        </div>
+        <div class="podium-scores">
+          <span class="podium-round-score" id="podium-round-p1">0 ₺</span>
+          <span class="podium-total-bank" id="podium-bank-p1">Kasa: 2,500 ₺</span>
+        </div>
+      </div>
+
+      <!-- Player 2 (AYŞE) -->
+      <div class="podium-card p3" id="podium-p2">
+        <div class="podium-header">
+          <span style="color: var(--podium-p3);">🟡 AYŞE</span>
+          <span class="podium-turn-indicator"></span>
+        </div>
+        <div class="podium-scores">
+          <span class="podium-round-score" id="podium-round-p2">0 ₺</span>
+          <span class="podium-total-bank" id="podium-bank-p2">Kasa: 1,000 ₺</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Permanent Detailed Hint Card (Sürekli Görünecek İpucu) -->
+    <div class="detailed-hint-box">
+      <span class="hint-icon-badge">💡</span>
+      <div class="hint-content-wrap">
+        <div class="hint-header-line">
+          <span class="hint-badge-tag">DETAYLI İPUCU</span>
+          <span class="hint-category-tag" id="category-text">GÜNÜN ÖZEL ÇARKIŞİFRESİ</span>
+        </div>
+        <div class="hint-body-text" id="detailed-hint-text">
+          Güler yüzün, tatlı dilin ve uzlaşmacı konuşmanın en sert, öfkeli düşmanları dahi ikna edip dize getireceğini anlatan asırlık bir atasözü.
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. The Lighted Puzzle Board (TV Show Panosu) -->
+    <div class="board-container">
+      <div class="board-grid" id="board-grid">
+        <!-- Interactive 3D board tiles injected dynamically -->
+      </div>
+    </div>
+
+    <!-- 5. Host Speech / City Code Announcer Banner -->
+    <div class="host-speech-bar" id="host-speech-text">
+      🎤 Stüdyoya hoş geldiniz! Çarkı çevirerek başlayın.
+    </div>
+
+    <!-- 6. Wheel & Spin Arena (210px TV Show Wheel) -->
+    <main class="wheel-arena">
+      <div class="wheel-wrapper">
+        <!-- Mechanical Needle Ticker (At 12 o'clock) -->
+        <div class="wheel-pointer" id="wheel-pointer">
+          <svg viewBox="0 0 24 32" fill="none">
+            <path d="M12 30L2 6C1 4 2.5 1 5 1H19C21.5 1 23 4 22 6L12 30Z" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+            <circle cx="12" cy="7" r="3" fill="#ffffff"/>
+          </svg>
+        </div>
+
+        <!-- Wheel Canvas -->
+        <canvas id="wheel-canvas" width="210" height="210"></canvas>
+
+        <!-- Big Gold Center Hub -->
+        <div class="wheel-center-hub" onclick="window.carkiApp.spinWheel()">
+          <span class="hub-text">ÇEVİR</span>
+        </div>
+      </div>
+
+      <!-- Action Controls Row -->
+      <div class="action-buttons-row">
+        <button class="action-pill-btn" onclick="window.carkiApp.spinWheel()">
+          <span>🎡</span> Çevir
+        </button>
+        <button class="action-pill-btn" onclick="window.carkiApp.buyVowel()">
+          <span>🛒</span> Sesli Al (-250)
+        </button>
+        <button class="action-pill-btn btn-solve" onclick="window.carkiApp.openSolveModal()">
+          <span>🏆</span> Cümleyi Çöz
+        </button>
+        <button class="action-pill-btn btn-final" onclick="window.carkiApp.startGrandFinal()" title="Büyük Final Etabı">
+          <span>🏁</span> Final
+        </button>
+      </div>
+    </main>
+
+    <!-- 7. Nostalgic Turkish TV Show Keyboard -->
+    <footer class="keyboard-section">
+      <!-- Row 1 -->
+      <div class="keyboard-row">
+        <button class="carki-key vowel-key" data-key="E" onclick="window.carkiApp.guessLetter('E')" title="Edirne">E</button>
+        <button class="carki-key" data-key="R" onclick="window.carkiApp.guessLetter('R')" title="Rize">R</button>
+        <button class="carki-key" data-key="T" onclick="window.carkiApp.guessLetter('T')" title="Trabzon">T</button>
+        <button class="carki-key" data-key="Y" onclick="window.carkiApp.guessLetter('Y')" title="Yozgat">Y</button>
+        <button class="carki-key vowel-key" data-key="U" onclick="window.carkiApp.guessLetter('U')" title="Uşak">U</button>
+        <button class="carki-key vowel-key" data-key="I" onclick="window.carkiApp.guessLetter('I')" title="Isparta">I</button>
+        <button class="carki-key vowel-key" data-key="O" onclick="window.carkiApp.guessLetter('O')" title="Ordu">O</button>
+        <button class="carki-key" data-key="P" onclick="window.carkiApp.guessLetter('P')" title="Polatlı">P</button>
+        <button class="carki-key" data-key="Ğ" onclick="window.carkiApp.guessLetter('Ğ')" title="Yumuşak G">Ğ</button>
+        <button class="carki-key vowel-key" data-key="Ü" onclick="window.carkiApp.guessLetter('Ü')" title="Ünye">Ü</button>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="keyboard-row">
+        <button class="carki-key vowel-key" data-key="A" onclick="window.carkiApp.guessLetter('A')" title="Adana">A</button>
+        <button class="carki-key" data-key="S" onclick="window.carkiApp.guessLetter('S')" title="Sivas">S</button>
+        <button class="carki-key" data-key="D" onclick="window.carkiApp.guessLetter('D')" title="Denizli">D</button>
+        <button class="carki-key" data-key="F" onclick="window.carkiApp.guessLetter('F')" title="Fatsa">F</button>
+        <button class="carki-key" data-key="G" onclick="window.carkiApp.guessLetter('G')" title="Giresun">G</button>
+        <button class="carki-key" data-key="H" onclick="window.carkiApp.guessLetter('H')" title="Hatay">H</button>
+        <button class="carki-key" data-key="J" onclick="window.carkiApp.guessLetter('J')" title="Jandarma">J</button>
+        <button class="carki-key" data-key="K" onclick="window.carkiApp.guessLetter('K')" title="Kastamonu">K</button>
+        <button class="carki-key" data-key="L" onclick="window.carkiApp.guessLetter('L')" title="Lüleburgaz">L</button>
+        <button class="carki-key" data-key="Ş" onclick="window.carkiApp.guessLetter('Ş')" title="Şanlıurfa">Ş</button>
+        <button class="carki-key vowel-key" data-key="İ" onclick="window.carkiApp.guessLetter('İ')" title="İstanbul">İ</button>
+      </div>
+
+      <!-- Row 3 -->
+      <div class="keyboard-row">
+        <button class="carki-key" data-key="Z" onclick="window.carkiApp.guessLetter('Z')" title="Zonguldak">Z</button>
+        <button class="carki-key" data-key="C" onclick="window.carkiApp.guessLetter('C')" title="Ceyhan">C</button>
+        <button class="carki-key" data-key="Ç" onclick="window.carkiApp.guessLetter('Ç')" title="Çanakkale">Ç</button>
+        <button class="carki-key" data-key="V" onclick="window.carkiApp.guessLetter('V')" title="Van">V</button>
+        <button class="carki-key" data-key="B" onclick="window.carkiApp.guessLetter('B')" title="Bursa">B</button>
+        <button class="carki-key" data-key="N" onclick="window.carkiApp.guessLetter('N')" title="Niğde">N</button>
+        <button class="carki-key" data-key="M" onclick="window.carkiApp.guessLetter('M')" title="Manisa">M</button>
+        <button class="carki-key vowel-key" data-key="Ö" onclick="window.carkiApp.guessLetter('Ö')" title="Ödemiş">Ö</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- MODAL 1: ROUND VICTORY (Tur Galibiyeti & Puan Kilitleme) -->
+  <div class="modal-overlay" id="round-victory-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title" id="round-winner-name">SEN KAZANDIN! 🏆</div>
+        <button class="close-btn" onclick="document.getElementById('round-victory-modal').classList.remove('active')">&times;</button>
+      </div>
+
+      <div style="background: var(--bg-app); border-left: 3px solid var(--gold); border-radius: var(--radius-sm); padding: 12px; font-size: 0.95rem; font-weight: 700; color: var(--gold); text-align: center;" id="round-win-phrase">
+        "TATLI DİL YILANI DELİĞİNDEN ÇIKARIR"
+      </div>
+
+      <div style="text-align: center; padding: 6px;">
+        <div style="font-size: 0.75rem; color: var(--text-muted);">KASAYA KİLİTLENEN PUAN:</div>
+        <div style="font-size: 1.6rem; font-weight: 900; color: var(--mint); font-family: var(--font-mono);" id="round-win-score">12,500 ₺</div>
+        <div style="font-size: 0.72rem; color: var(--text-dim); margin-top: 2px;" id="round-win-total-bank">Toplam Kasası: 12,500 ₺</div>
+      </div>
+
+      <button class="btn-primary" onclick="window.carkiApp.startGrandFinal()">
+        <span>🚗</span> Büyük Finale Geç (Araba Etabı)
+      </button>
+
+      <button class="btn-secondary" onclick="window.carkiApp.copyShareResult()">
+        <span>📋</span> Skoru Panoya Kopyala
+      </button>
+
+      <button class="btn-secondary" onclick="document.getElementById('round-victory-modal').classList.remove('active'); window.carkiApp.loadPuzzle(PUZZLE_DATABASE[Math.floor(Math.random() * PUZZLE_DATABASE.length)]);">
+        <span>🔄</span> Yeni Tur Başlat
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL 2: BÜYÜK FİNAL ETABI (TV Araba & Altın Zarf Etabı) -->
+  <div class="modal-overlay" id="grand-final-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title">🚗 BÜYÜK FİNAL ETABI</div>
+        <button class="close-btn" onclick="document.getElementById('grand-final-modal').classList.remove('active')">&times;</button>
+      </div>
+
+      <!-- Step 1: Envelope Choice -->
+      <div id="final-envelope-step">
+        <p style="font-size: 0.8rem; color: var(--text-muted); text-align: center;">
+          Önce yarışacağınız <b>Altın Zarfı</b> seçin:
+        </p>
+        <div class="envelope-grid">
+          <div class="envelope-card" onclick="window.carkiApp.chooseFinalEnvelope(1, '🚗 SIFIR KM ARABA')">
+            <div class="envelope-icon">🚗</div>
+            <div class="envelope-num">1. ZARF</div>
+          </div>
+          <div class="envelope-card" onclick="window.carkiApp.chooseFinalEnvelope(2, '💰 50.000 TL NAKİT')">
+            <div class="envelope-icon">💰</div>
+            <div class="envelope-num">2. ZARF</div>
+          </div>
+          <div class="envelope-card" onclick="window.carkiApp.chooseFinalEnvelope(3, '✈️ PARİS & ROMA TATİLİ')">
+            <div class="envelope-icon">✈️</div>
+            <div class="envelope-num">3. ZARF</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2: Final Countdown & Word Puzzle -->
+      <div id="final-puzzle-step" style="display: none;">
+        <div id="final-prize-badge" style="font-size: 0.8rem; font-weight: 800; color: var(--gold); text-align: center; margin-bottom: 4px;">
+          🎁 1. Zarf: SIFIR KM ARABA
+        </div>
+
+        <p style="font-size: 0.74rem; color: var(--text-muted); text-align: center;">
+          Standart harflerimiz: <b>A, E, K, L, R</b> açıldı! 20 saniyede kelimeyi tahmin edin:
+        </p>
+
+        <!-- Final Lighted Tiles -->
+        <div style="display: flex; justify-content: center; gap: 3px; margin: 8px 0;" id="final-board-grid"></div>
+
+        <div class="final-timer-badge" id="final-timer-val">20s</div>
+
+        <input type="text" id="final-solve-input" class="solve-input-field" placeholder="FİNAL KELİMESİNİ YAZIN..." autocomplete="off">
+
+        <button class="btn-primary" onclick="window.carkiApp.submitFinalGuess()" style="margin-top: 8px;">
+          <span>🎯</span> Final Tahminini Gönder!
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: SOLVE MODAL (Tek Hamlede Cümleyi Çöz) -->
+  <div class="modal-overlay" id="solve-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title">🏆 Cümleyi Çöz</div>
+        <button class="close-btn" onclick="document.getElementById('solve-modal').classList.remove('active')">&times;</button>
+      </div>
+      <p style="font-size: 0.8rem; color: var(--text-muted);">
+        Cümlenin tamamını tek hamlede doğru tahmin ederseniz <b>+2500 Ekstra Puan</b> kazanır ve turu kasaya kilitlersiniz! Yanlış tahminde sıra geçer.
+      </p>
+      <input type="text" id="solve-input" class="solve-input-field" placeholder="CÜMLEYİ BURAYA YAZIN..." autocomplete="off">
+      <button class="btn-primary" onclick="window.carkiApp.submitSolveGuess()">
+        <span>🎯</span> Tahmini Gönder
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL 4: CATEGORIES & ARCHIVE -->
+  <div class="modal-overlay" id="categories-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title">🏛️ Şifre Kategorileri</div>
+        <button class="close-btn" onclick="document.getElementById('categories-modal').classList.remove('active')">&times;</button>
+      </div>
+      <p style="font-size: 0.8rem; color: var(--text-muted);">Oynamak istediğiniz kategoriyi seçin:</p>
+      <div style="display: flex; flex-direction: column; gap: 6px; max-height: 280px; overflow-y: auto;" id="categories-list">
+        <div class="action-pill-btn" style="justify-content: space-between; padding: 10px;" onclick="document.getElementById('categories-modal').classList.remove('active'); window.carkiApp.loadPuzzle(PUZZLE_DATABASE[0]);">
+          <span>🎯 Günün Özel Çarkıfeleği</span>
+          <span style="color: var(--gold);">▶ Oyna</span>
+        </div>
+        <div class="action-pill-btn" style="justify-content: space-between; padding: 10px;" onclick="document.getElementById('categories-modal').classList.remove('active'); window.carkiApp.loadPuzzle(PUZZLE_DATABASE[1]);">
+          <span>📜 Atasözleri & Deyimler #1</span>
+          <span style="color: var(--cyan);">▶ Oyna</span>
+        </div>
+        <div class="action-pill-btn" style="justify-content: space-between; padding: 10px;" onclick="document.getElementById('categories-modal').classList.remove('active'); window.carkiApp.loadPuzzle(PUZZLE_DATABASE[2]);">
+          <span>🎬 Yeşilçam Klasiği #1</span>
+          <span style="color: var(--cyan);">▶ Oyna</span>
+        </div>
+        <div class="action-pill-btn" style="justify-content: space-between; padding: 10px;" onclick="document.getElementById('categories-modal').classList.remove('active'); window.carkiApp.loadPuzzle(PUZZLE_DATABASE[3]);">
+          <span>🇹🇷 Tarihi Vecizeler</span>
+          <span style="color: var(--cyan);">▶ Oyna</span>
+        </div>
+        <div class="action-pill-btn" style="justify-content: space-between; padding: 10px;" onclick="document.getElementById('categories-modal').classList.remove('active'); window.carkiApp.loadPuzzle(PUZZLE_DATABASE[4]);">
+          <span>📜 Atasözleri & Deyimler #2</span>
+          <span style="color: var(--cyan);">▶ Oyna</span>
+        </div>
+        <div class="action-pill-btn" style="justify-content: space-between; padding: 10px;" onclick="document.getElementById('categories-modal').classList.remove('active'); window.carkiApp.loadPuzzle(PUZZLE_DATABASE[5]);">
+          <span>🎬 Türk Sineması #2</span>
+          <span style="color: var(--cyan);">▶ Oyna</span>
+        </div>
+        <div class="action-pill-btn" style="justify-content: space-between; padding: 10px;" onclick="document.getElementById('categories-modal').classList.remove('active'); window.carkiApp.loadPuzzle(PUZZLE_DATABASE[7]);">
+          <span>🇹🇷 Meclis İlkesi</span>
+          <span style="color: var(--cyan);">▶ Oyna</span>
+        </div>
+        <div class="action-pill-btn" style="justify-content: space-between; padding: 10px;" onclick="document.getElementById('categories-modal').classList.remove('active'); window.carkiApp.loadPuzzle(PUZZLE_DATABASE[8]);">
+          <span>🎵 Nostalji Şarkı</span>
+          <span style="color: var(--cyan);">▶ Oyna</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 5: HOW TO PLAY -->
+  <div class="modal-overlay" id="help-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title">📖 Çarkıfelek TV Kuralları</div>
+        <button class="close-btn" onclick="document.getElementById('help-modal').classList.remove('active')">&times;</button>
+      </div>
+      <div style="font-size: 0.8rem; line-height: 1.45; color: var(--text-muted); display: flex; flex-direction: column; gap: 8px;">
+        <p><b>1. 3 Yarışmacılı Stüdyo:</b> Kırmızı podyumda SEN varsın; Mavi podyumda Ahmet, Sarı podyumda Ayşe yarışıyor.</p>
+        <p><b>2. Çarkı Çevir & Harf Söyle:</b> Puan geldiğinde klavyeden bir sessiz harf seç ("Kastamonu'nun K'si!"). Panoda varsa <i>Harf Adedi × Çark Puanı</i> tur puanına eklenir ve sıra sende kalır!</p>
+        <p><b>3. Gerçek Kasa Mantığı:</b> Tur puanı geçicidir! Yalnızca cümleyi <b>DOĞRU ÇÖZEN</b> yarışmacı tur puanını ana kasasına kilitler; rakiplerin o turdaki puanları buharlaşır.</p>
+        <p><b>4. İflas ve Pas:</b> İFLAS tur puanını sıfırlar ve sırayı geçirir! PAS sırayı devreder.</p>
+        <p><b>5. Büyük Final Etabı:</b> Turu kazanan yarışmacı altın zarf seçip 20 saniyede arabayı kazanmak için final kelimesini çözer!</p>
+      </div>
+      <button class="btn-primary" onclick="document.getElementById('help-modal').classList.remove('active')">
+        Anladım, Yarışmaya Başla!
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notice" id="toast-notice">Sonuç panoya kopyalandı!</div>
+
+  <!-- Shared Libraries & Game Engine -->
+  <script src="../../shared/audio_synth.js"></script>
+  <script src="../../shared/haptics.js"></script>
+  <script src="audio.js"></script>
+  <script src="deciphera.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "cases": [{
+    "caseId": "LN-04-A",
+    "allowedSourceIds": ["LN-04-A-E2", "LN-04-A-E3"],
+    "fields": [
+      {"id":"person","label":"Kişi","choicesFrom":"suspects","choices":[{"id":"unknown","label":"Kişi için yetersiz kaynak.","insufficient":true}]},
+      {"id":"action","label":"Eylem","choices":[
+        {"id":"clock-opened-after","label":"Saat olaydan sonra açılmış olabilir."},
+        {"id":"clock-time-trusted","label":"Görünen saat olayın zamanını gösteriyor olabilir."},
+        {"id":"unknown","label":"Eylem için yetersiz kaynak.","insufficient":true}
+      ]},
+      {"id":"tool","label":"Araç","choices":[{"id":"unknown","label":"Araç bu kaynaklarla belirlenemedi.","insufficient":true}]},
+      {"id":"motive","label":"Gerekçe","choices":[{"id":"unproven","label":"Gerekçe henüz kanıtlanmadı.","insufficient":true}]}
+    ],
+    "acceptedActionChoiceIds": ["clock-opened-after"],
+    "closedExplanation": "Ölümden sonra duvar saatinin zamanı değiştirilerek olay daha erken olmuş gibi gösterilmiştir. Tezgâh tozu sonradan açılmayı; teslim kaydı ustanın iddia edilen saatten sonra hayatta olduğunu gösterir. Bu kaynaklar silahı veya güdüyü kanıtlamaz."
+  }]
+}

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "caseId": "LN-04-A",
+      "hypotheses": [
+        { "id": "H1", "text": "Saatte görünen zaman olayın zamanını doğru yansıtıyor." },
+        { "id": "H2", "text": "Saatte görünen zaman olayı yanıltıcı gösteriyor." }
+      ]
+    }
+  ]
+}

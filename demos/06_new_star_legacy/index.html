@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Project: New Star Legacy (NSL) - Canlı Oynanabilir Demo</title>
+  <link rel="stylesheet" href="../../shared/mobile_frame.css">
+  <link rel="stylesheet" href="nsl.css">
+</head>
+<body>
+
+  <!-- App Wrapper (Matches mobile_frame standard) -->
+  <div class="nsl-container">
+
+    <!-- Top Status Bar: HUD -->
+    <header class="nsl-hud">
+      <div class="hud-stat player-pill">
+        <span class="hud-icon">⭐</span>
+        <span class="hud-val" id="hud-name">#10 YILDIZ</span>
+      </div>
+
+      <div class="hud-stat energy-pill" title="Kondisyon / Enerji">
+        <span class="hud-icon">⚡</span>
+        <div class="energy-track">
+          <div class="energy-fill" id="hud-energy-fill" style="width: 85%;"></div>
+        </div>
+        <span class="hud-val" id="hud-energy-txt">85%</span>
+      </div>
+
+      <div class="hud-stat cash-pill">
+        <span class="hud-icon">💵</span>
+        <span class="hud-val" id="hud-cash">$1,450</span>
+      </div>
+
+      <div class="hud-actions">
+        <button class="icon-hud-btn" id="sound-btn" onclick="toggleNSLSound(this)" title="Sesi Aç/Kapat">🔊</button>
+      </div>
+    </header>
+
+    <!-- Sub-Header: Match / League Context Banner -->
+    <div class="league-ticker" id="league-ticker">
+      <span class="ticker-badge">🏆 SÜPER LİG</span>
+      <span class="ticker-text" id="ticker-match-info">16. Hafta • Kadıköy SK vs Fenerbahçe</span>
+      <span class="ticker-form" id="ticker-form-tag">İlk 11 🔥</span>
+    </div>
+
+    <!-- MAIN VIEWPORT (Controlled via Tab Navigation) -->
+    <main class="nsl-main" id="nsl-main">
+
+      <!-- ==============================================
+           TAB 1: MAÇ MERKEZİ (MATCH HUB)
+           ============================================== -->
+      <section class="tab-view active" id="view-match">
+        <div class="match-card">
+          <div class="match-teams">
+            <div class="team-block home">
+              <div class="team-crest">⚪🔴</div>
+              <div class="team-name" id="match-home-name">Kadıköy SK</div>
+              <div class="team-rank">3. Sırada</div>
+            </div>
+            <div class="match-vs">
+              <div class="vs-text">VS</div>
+              <div class="match-time-tag">19:00</div>
+            </div>
+            <div class="team-block away">
+              <div class="team-crest">🟡🔵</div>
+              <div class="team-name" id="match-away-name">Fenerbahçe</div>
+              <div class="team-rank">1. Sırada</div>
+            </div>
+          </div>
+
+          <!-- Coach Directive & Rival Situation -->
+          <div class="directive-box">
+            <div class="directive-header">
+              <span class="dir-icon">📋</span>
+              <span class="dir-title">Teknik Direktör Talimatı:</span>
+            </div>
+            <div class="dir-desc" id="coach-directive-text">
+              "Rakip stoperler ağır. Defans arkasına koşuları kolla, en az 1 gol veya asist üret!"
+            </div>
+            <div class="dir-reward">Ödül: +12 Hoca Güveni • +$400 Maç Primi</div>
+          </div>
+
+          <!-- Squad Rivalry Status -->
+          <div class="squad-rivalry-bar">
+            <div class="rival-col you">
+              <div class="rival-title">Sen (İlk 11)</div>
+              <div class="rival-gauge">
+                <div class="gauge-fill you-fill" id="gauge-you" style="width: 82%;"></div>
+              </div>
+              <div class="rival-stat">Güven: %82</div>
+            </div>
+            <div class="rival-vs">⚔️</div>
+            <div class="rival-col rival">
+              <div class="rival-title">Burak Yılmaz (Yedek)</div>
+              <div class="rival-gauge">
+                <div class="gauge-fill rival-fill" id="gauge-rival" style="width: 74%;"></div>
+              </div>
+              <div class="rival-stat">Güven: %74</div>
+            </div>
+          </div>
+
+          <!-- Mevki Seçici / Demo Highlight Pozisyonu -->
+          <div class="position-selector-box">
+            <div class="pos-select-title">🎯 Denemek İstediğin Mevki / Rol:</div>
+            <div class="pos-chips">
+              <button class="pos-chip active" data-pos="ST" onclick="selectPositionRole('ST', this)">⚡ Forvet (Şut/Gol)</button>
+              <button class="pos-chip" data-pos="CAM" onclick="selectPositionRole('CAM', this)">🎯 10 Numara (Ara Pası)</button>
+              <button class="pos-chip" data-pos="CB" onclick="selectPositionRole('CB', this)">🛡️ Stoper (Kayarak Müdahale)</button>
+              <button class="pos-chip" data-pos="GK" onclick="selectPositionRole('GK', this)">🧤 Kaleci (Refleks Uzanış)</button>
+            </div>
+          </div>
+
+          <!-- Start Match CTA -->
+          <button class="kickoff-btn" id="btn-kickoff" onclick="startMatchSimulation()">
+            <span class="btn-glow"></span>
+            <span class="btn-txt">⚽ MAÇA BAŞLA (DERBİ)</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==============================================
+           TAB 2: CANLI SAHA & HIGHLIGHT ARENASI (ACTION)
+           ============================================== -->
+      <section class="tab-view" id="view-action">
+        
+        <!-- Live Scoreboard -->
+        <div class="scoreboard-bar">
+          <div class="score-team" id="sb-home">KDK 0</div>
+          <div class="score-clock">
+            <span class="clock-minute" id="sb-clock">00'</span>
+            <span class="clock-badge" id="sb-half">1. Yarı</span>
+          </div>
+          <div class="score-team" id="sb-away">0 FB</div>
+        </div>
+
+        <!-- 2D Pitch Radar Simulation -->
+        <div class="pitch-radar-wrapper" id="radar-container">
+          <canvas id="radar-canvas" width="390" height="90"></canvas>
+          <div class="match-ticker-overlay" id="match-ticker-msg">
+            Maç hakemin düdüğüyle başladı...
+          </div>
+        </div>
+
+        <!-- HIGHLIGHT INTERACTIVE ARENA -->
+        <div class="highlight-arena" id="highlight-arena">
+          
+          <!-- Top Prompt Banner -->
+          <div class="highlight-banner" id="hl-banner">
+            <span class="hl-tag" id="hl-type-tag">⚡ KRİTİK ŞUT FIRSATI!</span>
+            <div class="hl-instruction" id="hl-instr">Topu geriye çek, falso ver ve 90'a gönder!</div>
+          </div>
+
+          <!-- Interactive Physics Canvas (Field + Ball + Players) -->
+          <div class="canvas-container" id="canvas-container">
+            <canvas id="pitch-canvas" width="390" height="380"></canvas>
+
+            <!-- Touch / Aim Indicator -->
+            <div class="shot-guideline" id="shot-guide"></div>
+
+            <!-- Slow-Motion Bullet Time Flash Overlay -->
+            <div class="bullet-time-fx" id="bullet-time-fx"></div>
+
+            <!-- Big Result Splash (GOOOOL / MÜDAHALE / KURTARIŞ) -->
+            <div class="result-splash" id="result-splash">
+              <div class="splash-title" id="splash-title">GOOOOL!</div>
+              <div class="splash-sub" id="splash-sub">Mükemmel 90'a vuruş!</div>
+            </div>
+          </div>
+
+          <!-- Bottom Control Hints -->
+          <div class="arena-controls-hint" id="arena-hint">
+            👆 Parmağınla topu geriye çekip bırak (Drag & Release)
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ==============================================
+           TAB 3: KICKR - SOSYAL MEDYA AKIŞI
+           ============================================== -->
+      <section class="tab-view" id="view-kickr">
+        <div class="kickr-header">
+          <div class="kickr-title">
+            <span class="kickr-logo">⚡ Kickr</span>
+            <span class="kickr-badge">Canlı Akış</span>
+          </div>
+          <div class="kickr-follower-card">
+            <div class="fol-num" id="kickr-followers">18.4K</div>
+            <div class="fol-lbl">Takipçi • 🌟 Marka Değeri: Lv 2</div>
+          </div>
+        </div>
+
+        <!-- Dynamic Feed List -->
+        <div class="kickr-feed" id="kickr-feed-list">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- ==============================================
+           TAB 4: KARİYER, BASIN & PERSONA
+           ============================================== -->
+      <section class="tab-view" id="view-career">
+        <div class="career-wrapper">
+
+          <!-- Persona Alignment Box -->
+          <div class="persona-card">
+            <div class="sec-title">🎭 Oyuncu Personası & Karakter</div>
+            <div class="persona-bar-row">
+              <span class="p-lbl">Profesyonel</span>
+              <div class="p-track"><div class="p-fill pro" id="bar-pro" style="width: 72%;"></div></div>
+              <span class="p-lbl">Asi</span>
+            </div>
+            <div class="persona-bar-row">
+              <span class="p-lbl">Takım Oyuncusu</span>
+              <div class="p-track"><div class="p-fill team" id="bar-team" style="width: 80%;"></div></div>
+              <span class="p-lbl">Süperstar</span>
+            </div>
+            <div class="persona-bar-row">
+              <span class="p-lbl">Halk Sevgisi</span>
+              <div class="p-track"><div class="p-fill fan" id="bar-fan" style="width: 65%;"></div></div>
+              <span class="p-lbl">Ticari İkon</span>
+            </div>
+          </div>
+
+          <!-- Stats Grid -->
+          <div class="stats-card">
+            <div class="sec-title">⚡ Oyuncu Yetenekleri</div>
+            <div class="stat-grid">
+              <div class="stat-cell">
+                <span class="st-lbl">Şut & Bitiricilik</span>
+                <span class="st-val" id="stat-shot">76</span>
+              </div>
+              <div class="stat-cell">
+                <span class="st-lbl">Falso / Kavis</span>
+                <span class="st-val" id="stat-curl">71</span>
+              </div>
+              <div class="stat-cell">
+                <span class="st-lbl">Pas Görüşü</span>
+                <span class="st-val" id="stat-pass">74</span>
+              </div>
+              <div class="stat-cell">
+                <span class="st-lbl">Müdahale & Güç</span>
+                <span class="st-val" id="stat-tackle">68</span>
+              </div>
+              <div class="stat-cell">
+                <span class="st-lbl">Refleks / Çeviklik</span>
+                <span class="st-val" id="stat-reflex">73</span>
+              </div>
+              <div class="stat-cell">
+                <span class="st-lbl">Hoca Güveni</span>
+                <span class="st-val" id="stat-trust">82%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- World Cup Road / Turnuva Durumu -->
+          <div class="trophy-road-card">
+            <div class="sec-title">🌍 Turnuva & Kupa Takvimi</div>
+            <div class="road-steps">
+              <div class="road-step done">
+                <div class="step-icon">🥉</div>
+                <div class="step-info">
+                  <div class="step-title">TFF 1. Lig Şampiyonluğu</div>
+                  <div class="step-sub">Tamamlandı • Üst Lige Yükselindi</div>
+                </div>
+              </div>
+              <div class="road-step active">
+                <div class="step-icon">🏆</div>
+                <div class="step-info">
+                  <div class="step-title">Süper Lig & Türkiye Kupası</div>
+                  <div class="step-sub">Mevcut Sezon • 16. Hafta</div>
+                </div>
+              </div>
+              <div class="road-step locked">
+                <div class="step-icon">🌟</div>
+                <div class="step-info">
+                  <div class="step-title">Kıta Şampiyonası (UCL Muadili)</div>
+                  <div class="step-sub">Gelecek Sezon Hedefi</div>
+                </div>
+              </div>
+              <div class="road-step locked worldcup">
+                <div class="step-icon">🌎</div>
+                <div class="step-info">
+                  <div class="step-title">DÜNYA KUPASI (A Milli Takım)</div>
+                  <div class="step-sub">4. Yıl Zirvesi • Form > 80 Davet Bekliyor</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==============================================
+           TAB 5: MAĞAZA, KRAMPONLAR & LÜKS (SHOP)
+           ============================================== -->
+      <section class="tab-view" id="view-shop">
+        <div class="shop-wrapper">
+          <div class="sec-title">🛍️ Kulüp Mağazası & Yaşam Tarzı</div>
+
+          <!-- Energy Boost item -->
+          <div class="shop-item">
+            <div class="item-icon">⚡</div>
+            <div class="item-details">
+              <div class="item-name">Elektrolit Enerji İçeceği</div>
+              <div class="item-desc">+%35 Kondisyon Yeniler. Yorgunluğu siler.</div>
+            </div>
+            <button class="buy-btn" onclick="buyItem('energy', 60)">$60 Al</button>
+          </div>
+
+          <!-- Legacy Predator Boots -->
+          <div class="shop-item" id="item-boots">
+            <div class="item-icon">👟</div>
+            <div class="item-details">
+              <div class="item-name">Legacy Predator Elite Krampon</div>
+              <div class="item-desc">+8 Şut Gücü • +5 Falso Hassasiyeti.</div>
+            </div>
+            <button class="buy-btn" id="btn-buy-boots" onclick="buyItem('boots', 850)">$850 Al</button>
+          </div>
+
+          <!-- Swiss Luxury Watch -->
+          <div class="shop-item" id="item-watch">
+            <div class="item-icon">⌚</div>
+            <div class="item-details">
+              <div class="item-name">Lüks İsviçre Kol Saati</div>
+              <div class="item-desc">+2.500 Kickr Takipçisi • +%10 Sponsorluk Bonusu.</div>
+            </div>
+            <button class="buy-btn" id="btn-buy-watch" onclick="buyItem('watch', 1200)">$1,200 Al</button>
+          </div>
+
+          <!-- Supercar -->
+          <div class="shop-item" id="item-car">
+            <div class="item-icon">🏎️</div>
+            <div class="item-details">
+              <div class="item-name">İtalyan Spor Otomobil</div>
+              <div class="item-desc">Küresel Şöhret Seviyesi • VIP Etkinlik Girişi.</div>
+            </div>
+            <button class="buy-btn" id="btn-buy-car" onclick="buyItem('car', 15000)">$15,000 Al</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- POST-MATCH INTERVIEW DIALOG MODAL (Dynamic Decision Tree) -->
+    <div class="modal-overlay" id="interview-modal">
+      <div class="interview-dialog">
+        <div class="reporter-row">
+          <div class="reporter-avatar">🎙️</div>
+          <div class="reporter-info">
+            <div class="reporter-name">Mehmet Demirkol (Canlı Yayın)</div>
+            <div class="reporter-question" id="interview-question">
+              "Bugün sahada olağanüstüydün ama hocan seni 80. dakikada oyundan aldı. Kararı nasıl değerlendiriyorsun?"
+            </div>
+          </div>
+        </div>
+
+        <div class="interview-choices">
+          <button class="choice-btn pro" onclick="selectInterviewChoice(1)">
+            <span class="choice-badge">PROFESYONEL</span>
+            <span class="choice-text" id="choice-1-txt">"Hocamın takdiri. Önemli olan 3 puanı almaktı, takımıma tebrikler."</span>
+            <span class="choice-impact">+Hoca Güveni • +Takım Sevgisi</span>
+          </button>
+          <button class="choice-btn rebel" onclick="selectInterviewChoice(2)">
+            <span class="choice-badge">ASİ & İDDİALI</span>
+            <span class="choice-text" id="choice-2-txt">"Yanlış bir karardı. Sahada kalsaydım hat-trick yapardım!"</span>
+            <span class="choice-impact">+Kickr Viral Trend • -Hoca Güveni</span>
+          </button>
+          <button class="choice-btn sponsor" onclick="selectInterviewChoice(3)">
+            <span class="choice-badge">TİCARİ ODAK</span>
+            <span class="choice-text" id="choice-3-txt">"Ayağımdaki yeni kramponlarımın kalitesi maçı çözmeye yetti."</span>
+            <span class="choice-impact">+Marka Değeri • +$250 Sponsor Primi</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- POST MATCH SUMMARY MODAL -->
+    <div class="modal-overlay" id="summary-modal">
+      <div class="summary-dialog">
+        <div class="summary-header">
+          <div class="sum-trophy">🏆</div>
+          <div class="sum-title">MAÇ SONA ERDİ!</div>
+          <div class="sum-score" id="sum-score">Kadıköy SK 2 - 1 Fenerbahçe</div>
+        </div>
+
+        <div class="summary-rating-card">
+          <div class="rating-label">MAÇ PUANIN:</div>
+          <div class="rating-val" id="sum-rating">8.8</div>
+          <div class="rating-comment" id="sum-comment">🌟 MAÇIN ADAMI SEÇİLDİN!</div>
+        </div>
+
+        <div class="sum-rewards-grid">
+          <div class="reward-box">
+            <span class="rw-lbl">Kazanılan Prim</span>
+            <span class="rw-val" id="sum-cash">+$650</span>
+          </div>
+          <div class="reward-box">
+            <span class="rw-lbl">Gelişim XP</span>
+            <span class="rw-val">💾 +120 XP</span>
+          </div>
+          <div class="reward-box">
+            <span class="rw-lbl">Hoca Güveni</span>
+            <span class="rw-val" id="sum-trust">+5%</span>
+          </div>
+          <div class="reward-box">
+            <span class="rw-lbl">Yeni Takipçi</span>
+            <span class="rw-val" id="sum-followers">+1.8K</span>
+          </div>
+        </div>
+
+        <button class="continue-btn" onclick="closeSummaryAndOpenInterview()">
+          BASIN TOPLANTISINA GEÇ 🎙️
+        </button>
+      </div>
+    </div>
+
+    <!-- BOTTOM TAB NAVIGATION BAR -->
+    <nav class="nsl-nav">
+      <button class="nav-tab active" data-tab="view-match" onclick="switchTab('view-match', this)">
+        <span class="tab-icon">⚽</span>
+        <span class="tab-label">Maç</span>
+      </button>
+      <button class="nav-tab" data-tab="view-action" onclick="switchTab('view-action', this)">
+        <span class="tab-icon">🏟️</span>
+        <span class="tab-label">Saha</span>
+      </button>
+      <button class="nav-tab" data-tab="view-kickr" onclick="switchTab('view-kickr', this)">
+        <span class="tab-icon">⚡</span>
+        <span class="tab-label">Kickr</span>
+        <span class="tab-dot" id="kickr-unread-dot"></span>
+      </button>
+      <button class="nav-tab" data-tab="view-career" onclick="switchTab('view-career', this)">
+        <span class="tab-icon">🎭</span>
+        <span class="tab-label">Kariyer</span>
+      </button>
+      <button class="nav-tab" data-tab="view-shop" onclick="switchTab('view-shop', this)">
+        <span class="tab-icon">🛍️</span>
+        <span class="tab-label">Kulüp</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <!-- Shared Audio & Haptics Modules -->
+  <script src="../../shared/audio_synth.js"></script>
+  <script src="../../shared/haptics.js"></script>
+  <!-- Game Controller Script -->
+  <script src="nsl-movement.js"></script>
+  <script src="nsl-inventory.js"></script>
+  <script src="nsl-audio.js"></script>
+  <script src="nsl.js"></script>
+</body>
+</html>

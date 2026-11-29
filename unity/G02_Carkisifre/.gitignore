@@ -1,0 +1,10 @@
+/Tests/results/*.exe
+/Tests/results/*.pdb
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/Builds/
+/*.csproj
+/*.sln

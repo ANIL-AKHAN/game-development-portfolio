@@ -1,0 +1,5 @@
+{
+  "name": "G02.Editor",
+  "references": ["G02.Core", "G02.Runtime"],
+  "includePlatforms": ["Editor"]
+}

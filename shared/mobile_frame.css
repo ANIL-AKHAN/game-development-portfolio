@@ -1,0 +1,129 @@
+/* ==========================================================
+   MOBILE FRAME & RESPONSIVE CANVAS STYLES
+   Minimalist 9:16 Portrait Mobile Simulator
+   ========================================================== */
+
+:root {
+  --bg-dark: #0f172a;
+  --frame-border: #334155;
+  --bezel-color: #1e293b;
+  --screen-bg: #090d16;
+  --accent-gold: #f59e0b;
+  --accent-cyan: #06b6d4;
+  --accent-rose: #f43f5e;
+  --accent-emerald: #10b981;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* 9:16 Phone Shell */
+.phone-wrapper {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  max-width: 430px;
+  max-height: 890px;
+  background-color: var(--bezel-color);
+  border-radius: 44px;
+  padding: 12px;
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7),
+              0 0 0 1px var(--frame-border),
+              0 0 30px rgba(6, 182, 212, 0.15);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+/* If opened on a real mobile device, remove outer bezels */
+@media (max-width: 500px), (max-height: 700px) {
+  .phone-wrapper {
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+}
+
+.phone-screen {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  background-color: var(--screen-bg);
+  border-radius: 36px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 500px) {
+  .phone-screen {
+    border-radius: 0;
+  }
+}
+
+/* Dynamic Island / Camera Notch */
+.phone-island {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 110px;
+  height: 26px;
+  background-color: #000;
+  border-radius: 20px;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.island-camera {
+  width: 10px;
+  height: 10px;
+  background: #111827;
+  border: 1.5px solid #1f2937;
+  border-radius: 50%;
+}
+
+.island-mic {
+  width: 5px;
+  height: 5px;
+  background: #064e3b;
+  border-radius: 50%;
+}
+
+/* Screen Shake effect */
+.shake-screen {
+  animation: screenShake 0.35s cubic-bezier(.36,.07,.19,.97) both;
+}
+
+@keyframes screenShake {
+  10%, 90% { transform: translate3d(-2px, 1px, 0); }
+  20%, 80% { transform: translate3d(3px, -2px, 0); }
+  30%, 50%, 70% { transform: translate3d(-4px, 3px, 0); }
+  40%, 60% { transform: translate3d(4px, -3px, 0); }
+}

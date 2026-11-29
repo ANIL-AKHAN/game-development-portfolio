@@ -1,0 +1,7 @@
+{
+  "name": "G03.Core",
+  "rootNamespace": "G03.Core",
+  "references": [],
+  "autoReferenced": true,
+  "noEngineReferences": true
+}

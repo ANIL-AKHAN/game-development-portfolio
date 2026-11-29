@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Mobil Oyun Demo Laboratuvarı (3 Web Demosu)</title>
+  <link rel="stylesheet" href="shared/mobile_frame.css">
+  <style>
+    /* Master Hub Styles */
+    body {
+      background: radial-gradient(circle at 50% 20%, #1e1b4b 0%, #0f172a 60%, #020617 100%);
+      color: #f8fafc;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      gap: 32px;
+      padding: 24px;
+      overflow-y: auto;
+    }
+
+    /* Left Sidebar: Game Selection Menu */
+    .catalog-panel {
+      width: 440px;
+      max-height: 880px;
+      background: rgba(30, 41, 59, 0.7);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 28px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      overflow-y: auto;
+    }
+
+    .catalog-header h1 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #38bdf8, #818cf8, #c084fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 6px;
+    }
+
+    .catalog-header p {
+      font-size: 0.85rem;
+      color: #94a3b8;
+      line-height: 1.4;
+    }
+
+    .game-card {
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 18px;
+      padding: 16px;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .game-card:hover {
+      background: rgba(30, 41, 59, 0.9);
+      border-color: #38bdf8;
+      transform: translateY(-2px);
+    }
+
+    .game-card.active {
+      background: linear-gradient(145deg, rgba(30, 58, 138, 0.7), rgba(15, 23, 42, 0.9));
+      border: 1.5px solid #60a5fa;
+      box-shadow: 0 0 20px rgba(96, 165, 250, 0.3);
+    }
+
+    .game-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .game-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #f1f5f9;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 12px;
+      letter-spacing: 0.5px;
+    }
+
+    .badge-ready { background: rgba(16, 185, 129, 0.2); color: #34d399; border: 1px solid rgba(52, 211, 153, 0.3); }
+    .badge-next { background: rgba(245, 158, 11, 0.2); color: #fbbf24; border: 1px solid rgba(251, 191, 36, 0.3); }
+    .badge-queue { background: rgba(148, 163, 184, 0.15); color: #cbd5e1; border: 1px solid rgba(203, 213, 225, 0.2); }
+
+    .game-desc {
+      font-size: 0.8rem;
+      color: #94a3b8;
+      line-height: 1.4;
+    }
+
+    .game-tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .tag {
+      font-size: 0.7rem;
+      background: rgba(255, 255, 255, 0.05);
+      color: #cbd5e1;
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    /* Phone Simulator Frame */
+    .simulator-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .sim-status {
+      font-size: 0.85rem;
+      color: #94a3b8;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      background-color: #10b981;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #10b981;
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+
+    iframe#demo-frame {
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: #090d16;
+      border-radius: 36px;
+    }
+
+    @media (max-width: 960px) {
+      body {
+        flex-direction: column;
+        padding: 12px;
+      }
+      .catalog-panel {
+        width: 100%;
+        max-width: 430px;
+        max-height: 340px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Game Selection Sidebar -->
+  <aside class="catalog-panel">
+    <div class="catalog-header">
+      <h1>🎮 Mobil Demo Laboratuvarı</h1>
+      <p>3 Web Demosu için Canlı Prototip & Oynanış Simülatörü</p>
+    </div>
+
+    <!-- 1. KOPUK (LexiLoop) -->
+    <div class="game-card" onclick="loadGame('demos/01_kopuk/index.html', this)">
+      <div class="game-header-row">
+        <div class="game-title">🔗 1. KOPUK (LexiLoop)</div>
+        <span class="badge badge-ready">İLK DEMO</span>
+      </div>
+      <div class="game-desc">Dairesel 6'lı kelime halkası: Son 2 harf = ilk 2 harf. Sahte kelimeyi fırlat, heceyi tamamla ve zinciri kilitle!</div>
+      <div class="game-tags">
+        <span class="tag">Wordle/NYT Ruhu</span>
+        <span class="tag">Kelepçe Kilit</span>
+        <span class="tag">Tek Parmak UX</span>
+      </div>
+    </div>
+
+    <!-- 4. ÇARKIŞİFRE TV (Çarkıfelek Stüdyosu) -->
+    <div class="game-card" onclick="loadGame('demos/04_deciphera/index.html', this)">
+      <div class="game-header-row">
+        <div class="game-title">📺 4. ÇARKIŞİFRE TV (Çarkıfelek)</div>
+        <span class="badge badge-ready">TV STÜDYO SÜRÜMÜ</span>
+      </div>
+      <div class="game-desc">Gerçek televizyon formatı: 3 yarışmacı podyumu, nostaljik şehir anonsları ("Kastamonu'nun K'si"), tur puanını kasaya kilitleme, iflas/pas gerilimi ve 20 saniyelik arabalı Büyük Final Etabı!</div>
+      <div class="game-tags">
+        <span class="tag">3 Yarışmacı Podyumu</span>
+        <span class="tag">Şehir Kodları</span>
+        <span class="tag">Araba & Final Etabı</span>
+        <span class="tag">9:16 TV Stüdyosu</span>
+      </div>
+    </div>
+
+    <!-- 6. NEW STAR LEGACY (Futbol RPG & Highlight Simülatörü) -->
+    <div class="game-card active" onclick="loadGame('demos/06_new_star_legacy/index.html', this)">
+      <div class="game-header-row">
+        <div class="game-title">⚽ 6. NEW STAR LEGACY (NSL)</div>
+        <span class="badge badge-ready">YENİ FUTBOL RPG</span>
+      </div>
+      <div class="game-desc">Efsanevi NSS ruhunda modern futbol RPG'si: Bullet-Time falsolu şutlar, Teammate IQ kilit ara pasları, kayarak müdahale ve kaleci refleksleri! Kadro içi Burak Yılmaz rekabeti, basın toplantısı karar ağacı ve Kickr sosyal medyası.</div>
+      <div class="game-tags">
+        <span class="tag">NSS Ruhu</span>
+        <span class="tag">Bullet-Time Falso</span>
+        <span class="tag">Tüm Mevkiler (ST/CB/GK)</span>
+        <span class="tag">Basın & Kickr RPG</span>
+        <span class="tag">Dünya Kupası</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Interactive 9:16 Mobile Phone Simulator -->
+  <main class="simulator-container">
+    <div class="sim-status">
+      <span class="live-dot"></span>
+      <span id="active-title">NEW STAR LEGACY (NSL) - Canlı Test</span>
+    </div>
+
+    <div class="phone-wrapper">
+      <div class="phone-island">
+        <div class="island-camera"></div>
+        <div class="island-mic"></div>
+      </div>
+      <div class="phone-screen">
+        <iframe id="demo-frame" src="demos/06_new_star_legacy/index.html"></iframe>
+      </div>
+    </div>
+  </main>
+
+  <script src="shared/audio_synth.js"></script>
+  <script src="shared/haptics.js"></script>
+  <script>
+    function loadGame(url, cardEl) {
+      document.querySelectorAll('.game-card').forEach(c => c.classList.remove('active'));
+      cardEl.classList.add('active');
+      document.getElementById('demo-frame').src = url;
+      const title = cardEl.querySelector('.game-title').innerText;
+      document.getElementById('active-title').innerText = title + ' - Canlı Test';
+      window.audioSynth.playClick();
+      window.haptics.light();
+    }
+  </script>
+</body>
+</html>

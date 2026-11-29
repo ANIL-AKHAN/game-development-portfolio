@@ -1,0 +1,5 @@
+{
+  "name": "G02.Core",
+  "rootNamespace": "G02",
+  "noEngineReferences": true
+}

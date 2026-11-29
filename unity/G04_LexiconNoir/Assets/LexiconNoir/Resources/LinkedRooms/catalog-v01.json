@@ -1,0 +1,25 @@
+{
+ "version":1,
+ "cases":[
+  {"caseId":"LN-05-A",
+   "areas":[{"id":"primary","label":"Olay yeri","world":"primary","unlockObservation":""}],
+   "props":[{"areaId":"primary","id":"lamp","motor":"RoomLamp","defaultEnabled":false},{"areaId":"primary","id":"drawer","motor":"RoomDrawer","defaultEnabled":false}],
+   "observations":[
+    {"id":"read-K17","areaId":"primary","text":"K-17 · Fotoğraf eki.","relatedSourceId":"","requiredTargets":["primary|lamp"],"requiredObservations":[]},
+    {"id":"appendix-K17","areaId":"primary","text":"K-17 · Katalog fotoğrafının arşiv işareti.","relatedSourceId":"LN-05-A-E2","requiredTargets":["primary|lamp","primary|drawer"],"requiredObservations":["read-K17"]}],
+   "marks":[
+    {"id":"table-K17","areaId":"primary","observationId":"read-K17","parentPropId":"","printedText":"K-17","x":655,"y":515,"width":40,"height":17,"angle":-7,"requiredTargets":["primary|lamp"],"requiredObservations":[]},
+    {"id":"drawer-K17","areaId":"primary","observationId":"appendix-K17","parentPropId":"drawer","printedText":"K-17","x":-20,"y":18,"width":36,"height":15,"angle":-3,"requiredTargets":["primary|lamp","primary|drawer"],"requiredObservations":["read-K17"]}]},
+  {"caseId":"LN-06-A",
+   "areas":[{"id":"primary","label":"Peron","world":"primary","unlockObservation":""},{"id":"office","label":"Kayıt ofisi","world":"Study","unlockObservation":"read-R06"}],
+   "props":[{"areaId":"primary","id":"platform-lamp","motor":"ExpandedLight","defaultEnabled":true},{"areaId":"office","id":"lamp","motor":"RoomLamp","defaultEnabled":false},{"areaId":"office","id":"drawer","motor":"RoomDrawer","defaultEnabled":false}],
+   "observations":[
+    {"id":"read-R06","areaId":"primary","text":"R-06 · Kontrol arşivi — Kayıt ofisi.","relatedSourceId":"","requiredTargets":["primary|platform-lamp"],"requiredObservations":[]},
+    {"id":"archive-R06","areaId":"office","text":"R-06 · Kontrol fişinin arşiv dosyası.","relatedSourceId":"LN-06-A-E3","requiredTargets":["office|lamp","office|drawer"],"requiredObservations":["read-R06"]}],
+   "marks":[
+    {"id":"platform-R06","areaId":"primary","observationId":"read-R06","parentPropId":"","printedText":"R-06","x":1028,"y":240,"width":44,"height":17,"angle":-2,"requiredTargets":["primary|platform-lamp"],"requiredObservations":[]},
+    {"id":"office-index-R06","areaId":"office","observationId":"read-R06","parentPropId":"","printedText":"R-06","x":655,"y":515,"width":40,"height":17,"angle":-7,"requiredTargets":["office|lamp"],"requiredObservations":["read-R06"]},
+    {"id":"office-archive-R06","areaId":"office","observationId":"archive-R06","parentPropId":"drawer","printedText":"R-06","x":-20,"y":18,"width":36,"height":15,"angle":-3,"requiredTargets":["office|lamp","office|drawer"],"requiredObservations":["read-R06"]}]
+  }
+ ]
+}

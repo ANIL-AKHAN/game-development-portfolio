@@ -1,0 +1,85 @@
+{
+  "source": "Grab3D man-base-character-rigged",
+  "license": "CC0-1.0; AI-assisted origin documented",
+  "heightMeters": 1.8000000013593649,
+  "sourcePolygons": 262348,
+  "fieldPolygons": 75350,
+  "vertices": 51552,
+  "materials": [
+    "BootLaces",
+    "BootShell",
+    "BootStuds",
+    "Boots",
+    "Collar",
+    "Hair",
+    "HairLocks",
+    "Jersey",
+    "NeckSkin",
+    "Shorts",
+    "Skin",
+    "Socks"
+  ],
+  "textures": [
+    "FootballerKit.png",
+    "BaseColor.png",
+    "Normal.png",
+    "MetalRough.png"
+  ],
+  "bones": [
+    "Hips",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "Spine02",
+    "Spine01",
+    "Spine",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "neck",
+    "Head",
+    "head_end",
+    "headfront",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightHand"
+  ],
+  "actions": [
+    {
+      "name": "idle",
+      "range": [
+        0.0,
+        60.0
+      ]
+    },
+    {
+      "name": "run",
+      "range": [
+        0.0,
+        15.0
+      ]
+    },
+    {
+      "name": "walk",
+      "range": [
+        0.0,
+        24.0
+      ]
+    }
+  ],
+  "fittedFootballBoots": true,
+  "cleanedOriginalClothFaces": 7439,
+  "darkNaturalHairFaces": 4024,
+  "wavyHeadWeightedHair": true,
+  "canonicalIdentityRevision": "B-Flow-20261127",
+  "headWeightedCurls": 188,
+  "continuousFootballFabric": true,
+  "sourceBindAndActionsPreserved": true
+}

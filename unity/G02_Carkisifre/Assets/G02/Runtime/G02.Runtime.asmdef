@@ -1,0 +1,5 @@
+{
+  "name": "G02.Runtime",
+  "rootNamespace": "G02",
+  "references": ["G02.Core", "Unity.ugui", "Unity.InputSystem"]
+}

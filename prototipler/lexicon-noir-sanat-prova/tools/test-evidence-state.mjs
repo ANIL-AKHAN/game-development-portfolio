@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const source=fs.readFileSync(new URL('../evidence-state.js',import.meta.url),'utf8');
+const{createEvidenceState}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
+const state=createEvidenceState(null);
+assert.deepEqual(state.ids(),[]);
+assert.equal(state.collect('clueNote'),true);
+assert.equal(state.collect('clueNote'),false);
+assert.equal(state.collect('unknown'),false);
+assert.equal(state.collect('clueCloth'),true);
+assert.equal(state.collect('clueFootprint'),true);
+assert.equal(state.ids().length,3);
+assert.deepEqual(createEvidenceState(state.serialize()).ids(),state.ids());
+assert.deepEqual(createEvidenceState('{broken').ids(),[]);
+assert.deepEqual(createEvidenceState('{"version":2,"collected":["clueNote"]}').ids(),[]);
+assert.deepEqual(createEvidenceState('{"version":1,"collected":["clueNote","clueNote",null,"unknown"]}').ids(),['clueNote']);
+state.reset();assert.deepEqual(createEvidenceState(state.serialize()).ids(),[]);
+console.log('PASS: collection, duplicates, unknown ids, restore, corrupt saves, reset');
